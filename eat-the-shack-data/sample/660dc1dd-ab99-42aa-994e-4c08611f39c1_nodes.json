@@ -1,0 +1,236 @@
+[
+  {
+    "node": "AMA3602 Applied Linear Models",
+    "description": "AMA3602 Applied Linear Models",
+    "level": 1,
+    "page": 1
+  },
+  {
+    "node": "Chapter 1. Preliminaries",
+    "description": "Chapter 1. Preliminaries",
+    "level": 2,
+    "page": 1
+  },
+  {
+    "node": "Normal Distribution",
+    "description": "Normal Distribution",
+    "level": 3,
+    "page": 2
+  },
+  {
+    "node": "定义 (pdf, mean, variance)",
+    "description": "定义 (pdf, mean, variance)",
+    "level": 4,
+    "page": 2
+  },
+  {
+    "node": "线性变换性质 (aX+b)",
+    "description": "线性变换性质 (aX+b)",
+    "level": 4,
+    "page": 3
+  },
+  {
+    "node": "和的正态性 (∑Xi)",
+    "description": "和的正态性 (∑Xi)",
+    "level": 4,
+    "page": 3
+  },
+  {
+    "node": "标准正态 (Z ~ N(0,1))",
+    "description": "标准正态 (Z ~ N(0,1))",
+    "level": 4,
+    "page": 4
+  },
+  {
+    "node": "Chi-square Distribution",
+    "description": "Chi-square Distribution",
+    "level": 3,
+    "page": 6
+  },
+  {
+    "node": "定义 (pdf, gamma)",
+    "description": "定义 (pdf, gamma)",
+    "level": 4,
+    "page": 6
+  },
+  {
+    "node": "不同自由度密度形状",
+    "description": "不同自由度密度形状",
+    "level": 4,
+    "page": 7
+  },
+  {
+    "node": "性质 (均值 ν, 方差 2ν)",
+    "description": "性质 (均值 ν, 方差 2ν)",
+    "level": 4,
+    "page": 8
+  },
+  {
+    "node": "与标准正态的关系 (Z²)",
+    "description": "与标准正态的关系 (Z²)",
+    "level": 4,
+    "page": 8
+  },
+  {
+    "node": "独立加和性质 (∑χ²)",
+    "description": "独立加和性质 (∑χ²)",
+    "level": 4,
+    "page": 8
+  },
+  {
+    "node": "样本方差关系 (n-1)S²/σ² ~ χ²_{n-1}",
+    "description": "样本方差关系 (n-1)S²/σ² ~ χ²_{n-1}",
+    "level": 4,
+    "page": 9
+  },
+  {
+    "node": "t-Distribution",
+    "description": "t-Distribution",
+    "level": 3,
+    "page": 10
+  },
+  {
+    "node": "定义 (Z/√(V/ν))",
+    "description": "定义 (Z/√(V/ν))",
+    "level": 4,
+    "page": 10
+  },
+  {
+    "node": "密度函数 (公式)",
+    "description": "密度函数 (公式)",
+    "level": 4,
+    "page": 10
+  },
+  {
+    "node": "当 ν→∞ 时趋近标准正态",
+    "description": "当 ν→∞ 时趋近标准正态",
+    "level": 4,
+    "page": 11
+  },
+  {
+    "node": "不同自由度密度图",
+    "description": "不同自由度密度图",
+    "level": 4,
+    "page": 11
+  },
+  {
+    "node": "样本均值检验统计量 (T = (X̄-µ)/(S/√n))",
+    "description": "样本均值检验统计量 (T = (X̄-µ)/(S/√n))",
+    "level": 4,
+    "page": 12
+  },
+  {
+    "node": "F-Distribution",
+    "description": "F-Distribution",
+    "level": 3,
+    "page": 14
+  },
+  {
+    "node": "定义 (U/ν₁)/(V/ν₂)",
+    "description": "定义 (U/ν₁)/(V/ν₂)",
+    "level": 4,
+    "page": 14
+  },
+  {
+    "node": "密度函数 (公式)",
+    "description": "密度函数 (公式)",
+    "level": 4,
+    "page": 14
+  },
+  {
+    "node": "与 t² 的关系 (T² ~ F_{1,ν})",
+    "description": "与 t² 的关系 (T² ~ F_{1,ν})",
+    "level": 4,
+    "page": 14
+  },
+  {
+    "node": "Hypothesis Testing",
+    "description": "Hypothesis Testing",
+    "level": 3,
+    "page": 15
+  },
+  {
+    "node": "组成要素 (模型, H₁, H₀, 检验统计量, 拒绝域, 显著性水平)",
+    "description": "组成要素 (模型, H₁, H₀, 检验统计量, 拒绝域, 显著性水平)",
+    "level": 4,
+    "page": 15
+  },
+  {
+    "node": "示例 (正态均值检验 H₀:µ=0 vs H₁:µ>0)",
+    "description": "示例 (正态均值检验 H₀:µ=0 vs H₁:µ>0)",
+    "level": 4,
+    "page": 16
+  },
+  {
+    "node": "检验统计量 Z = (X̄-µ)/(S/√n)",
+    "description": "检验统计量 Z = (X̄-µ)/(S/√n)",
+    "level": 4,
+    "page": 16
+  },
+  {
+    "node": "显著性水平 α 与临界值 (c = t_{n-1,α})",
+    "description": "显著性水平 α 与临界值 (c = t_{n-1,α})",
+    "level": 4,
+    "page": 16
+  },
+  {
+    "node": "p-Value",
+    "description": "p-Value",
+    "level": 3,
+    "page": 17
+  },
+  {
+    "node": "定义 (最小 α 使拒绝 H₀)",
+    "description": "定义 (最小 α 使拒绝 H₀)",
+    "level": 4,
+    "page": 17
+  },
+  {
+    "node": "解释 (在 H₀ 下观察到更极端数据的概率)",
+    "description": "解释 (在 H₀ 下观察到更极端数据的概率)",
+    "level": 4,
+    "page": 17
+  },
+  {
+    "node": "计算方式 (W ≤ k 或 W ≥ k)",
+    "description": "计算方式 (W ≤ k 或 W ≥ k)",
+    "level": 4,
+    "page": 17
+  },
+  {
+    "node": "Introduction to Regression Modeling",
+    "description": "Introduction to Regression Modeling",
+    "level": 3,
+    "page": 18
+  },
+  {
+    "node": "散点图 (观察关系)",
+    "description": "散点图 (观察关系)",
+    "level": 4,
+    "page": 18
+  },
+  {
+    "node": "直线模型 Y = β₀ + β₁X",
+    "description": "直线模型 Y = β₀ + β₁X",
+    "level": 4,
+    "page": 20
+  },
+  {
+    "node": "随机误差 ε (均值 0, 方差 σ²)",
+    "description": "随机误差 ε (均值 0, 方差 σ²)",
+    "level": 4,
+    "page": 21
+  },
+  {
+    "node": "条件期望 E(Y|X=x) = β₀ + β₁x",
+    "description": "条件期望 E(Y|X=x) = β₀ + β₁x",
+    "level": 4,
+    "page": 21
+  },
+  {
+    "node": "条件方差 Var(Y|X=x) = σ²",
+    "description": "条件方差 Var(Y|X=x) = σ²",
+    "level": 4,
+    "page": 21
+  }
+]

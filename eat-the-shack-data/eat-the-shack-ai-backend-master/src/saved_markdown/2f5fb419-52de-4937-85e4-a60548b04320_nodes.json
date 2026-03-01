@@ -1,0 +1,494 @@
+[
+  {
+    "node": "AMA3602 APPLIED LINEAR MODELS (Chapter 1 Preliminaries)",
+    "description": "AMA3602 APPLIED LINEAR MODELS (Chapter 1 Preliminaries)",
+    "level": 1,
+    "page": 1
+  },
+  {
+    "node": "Normal Distribution",
+    "description": "Normal Distribution",
+    "level": 2,
+    "page": 2
+  },
+  {
+    "node": "PDF formula",
+    "description": "PDF formula",
+    "level": 3,
+    "page": 2
+  },
+  {
+    "node": "Mean µ",
+    "description": "Mean µ",
+    "level": 3,
+    "page": 2
+  },
+  {
+    "node": "Variance σ²",
+    "description": "Variance σ²",
+    "level": 3,
+    "page": 2
+  },
+  {
+    "node": "Notation X ~ N(µ, σ²)",
+    "description": "Notation X ~ N(µ, σ²)",
+    "level": 3,
+    "page": 2
+  },
+  {
+    "node": "Normal Distribution Properties",
+    "description": "Normal Distribution Properties",
+    "level": 2,
+    "page": 3
+  },
+  {
+    "node": "Linear transformation",
+    "description": "Linear transformation",
+    "level": 3,
+    "page": 3
+  },
+  {
+    "node": "Sum of independent normals",
+    "description": "Sum of independent normals",
+    "level": 3,
+    "page": 3
+  },
+  {
+    "node": "Standard normal",
+    "description": "Standard normal",
+    "level": 3,
+    "page": 3
+  },
+  {
+    "node": "Normal Distribution Characteristics",
+    "description": "Normal Distribution Characteristics",
+    "level": 2,
+    "page": 4
+  },
+  {
+    "node": "Symmetry",
+    "description": "Symmetry",
+    "level": 3,
+    "page": 4
+  },
+  {
+    "node": "Centered at µ",
+    "description": "Centered at µ",
+    "level": 3,
+    "page": 4
+  },
+  {
+    "node": "Variance width",
+    "description": "Variance width",
+    "level": 3,
+    "page": 4
+  },
+  {
+    "node": "Standard Normal Distribution",
+    "description": "Standard Normal Distribution",
+    "level": 2,
+    "page": 5
+  },
+  {
+    "node": "PDF ϕ(z)",
+    "description": "PDF ϕ(z)",
+    "level": 3,
+    "page": 5
+  },
+  {
+    "node": "CDF Φ(z) no closed form",
+    "description": "CDF Φ(z) no closed form",
+    "level": 3,
+    "page": 5
+  },
+  {
+    "node": "Chi-square Distribution",
+    "description": "Chi-square Distribution",
+    "level": 2,
+    "page": 6
+  },
+  {
+    "node": "PDF formula",
+    "description": "PDF formula",
+    "level": 3,
+    "page": 6
+  },
+  {
+    "node": "Gamma function definition",
+    "description": "Gamma function definition",
+    "level": 3,
+    "page": 6
+  },
+  {
+    "node": "Notation X ~ χ²_ν",
+    "description": "Notation X ~ χ²_ν",
+    "level": 3,
+    "page": 6
+  },
+  {
+    "node": "Chi-square Distribution Densities",
+    "description": "Chi-square Distribution Densities",
+    "level": 2,
+    "page": 7
+  },
+  {
+    "node": "ν=1,3,5,7",
+    "description": "ν=1,3,5,7",
+    "level": 3,
+    "page": 7
+  },
+  {
+    "node": "Chi-square Distribution Properties",
+    "description": "Chi-square Distribution Properties",
+    "level": 2,
+    "page": 8
+  },
+  {
+    "node": "Mean ν",
+    "description": "Mean ν",
+    "level": 3,
+    "page": 8
+  },
+  {
+    "node": "Variance 2ν",
+    "description": "Variance 2ν",
+    "level": 3,
+    "page": 8
+  },
+  {
+    "node": "Z² relation",
+    "description": "Z² relation",
+    "level": 3,
+    "page": 8
+  },
+  {
+    "node": "Sum of independent chi-square",
+    "description": "Sum of independent chi-square",
+    "level": 3,
+    "page": 8
+  },
+  {
+    "node": "Chi-square in Sample Variance",
+    "description": "Chi-square in Sample Variance",
+    "level": 2,
+    "page": 9
+  },
+  {
+    "node": "Sample variance S² definition",
+    "description": "Sample variance S² definition",
+    "level": 3,
+    "page": 9
+  },
+  {
+    "node": "(n−1)S²/σ² ~ χ²_{n−1}",
+    "description": "(n−1)S²/σ² ~ χ²_{n−1}",
+    "level": 3,
+    "page": 9
+  },
+  {
+    "node": "Question on ˜S²",
+    "description": "Question on ˜S²",
+    "level": 3,
+    "page": 9
+  },
+  {
+    "node": "t-Distribution",
+    "description": "t-Distribution",
+    "level": 2,
+    "page": 10
+  },
+  {
+    "node": "Definition T = Z√(V/ν)",
+    "description": "Definition T = Z√(V/ν)",
+    "level": 3,
+    "page": 10
+  },
+  {
+    "node": "PDF formula",
+    "description": "PDF formula",
+    "level": 3,
+    "page": 10
+  },
+  {
+    "node": "Mean 0 for ν>1",
+    "description": "Mean 0 for ν>1",
+    "level": 3,
+    "page": 10
+  },
+  {
+    "node": "t-Distribution Properties",
+    "description": "t-Distribution Properties",
+    "level": 2,
+    "page": 11
+  },
+  {
+    "node": "Convergence to normal",
+    "description": "Convergence to normal",
+    "level": 3,
+    "page": 11
+  },
+  {
+    "node": "Density plots at ν=5,10,30",
+    "description": "Density plots at ν=5,10,30",
+    "level": 3,
+    "page": 11
+  },
+  {
+    "node": "t-Distribution from Sample",
+    "description": "t-Distribution from Sample",
+    "level": 2,
+    "page": 12
+  },
+  {
+    "node": "T = (X̄−μ)/(S/√n)",
+    "description": "T = (X̄−μ)/(S/√n)",
+    "level": 3,
+    "page": 12
+  },
+  {
+    "node": "Derivation steps",
+    "description": "Derivation steps",
+    "level": 3,
+    "page": 12
+  },
+  {
+    "node": "t-Distribution Derivation",
+    "description": "t-Distribution Derivation",
+    "level": 2,
+    "page": 13
+  },
+  {
+    "node": "Standard normal part",
+    "description": "Standard normal part",
+    "level": 3,
+    "page": 13
+  },
+  {
+    "node": "Chi-square part",
+    "description": "Chi-square part",
+    "level": 3,
+    "page": 13
+  },
+  {
+    "node": "Independence",
+    "description": "Independence",
+    "level": 3,
+    "page": 13
+  },
+  {
+    "node": "F-Distribution",
+    "description": "F-Distribution",
+    "level": 2,
+    "page": 14
+  },
+  {
+    "node": "Definition F = (U/ν₁)/(V/ν₂)",
+    "description": "Definition F = (U/ν₁)/(V/ν₂)",
+    "level": 3,
+    "page": 14
+  },
+  {
+    "node": "PDF formula",
+    "description": "PDF formula",
+    "level": 3,
+    "page": 14
+  },
+  {
+    "node": "Relation T² ~ F_{1,ν}",
+    "description": "Relation T² ~ F_{1,ν}",
+    "level": 3,
+    "page": 14
+  },
+  {
+    "node": "Hypothesis Testing Basics",
+    "description": "Hypothesis Testing Basics",
+    "level": 2,
+    "page": 15
+  },
+  {
+    "node": "Population model",
+    "description": "Population model",
+    "level": 3,
+    "page": 15
+  },
+  {
+    "node": "Alternative hypothesis H₁",
+    "description": "Alternative hypothesis H₁",
+    "level": 3,
+    "page": 15
+  },
+  {
+    "node": "Null hypothesis H₀",
+    "description": "Null hypothesis H₀",
+    "level": 3,
+    "page": 15
+  },
+  {
+    "node": "Test statistic",
+    "description": "Test statistic",
+    "level": 3,
+    "page": 15
+  },
+  {
+    "node": "Rejection region",
+    "description": "Rejection region",
+    "level": 3,
+    "page": 15
+  },
+  {
+    "node": "Significance level",
+    "description": "Significance level",
+    "level": 3,
+    "page": 15
+  },
+  {
+    "node": "Hypothesis Testing Example",
+    "description": "Hypothesis Testing Example",
+    "level": 2,
+    "page": 16
+  },
+  {
+    "node": "Test μ=0 vs μ>0",
+    "description": "Test μ=0 vs μ>0",
+    "level": 3,
+    "page": 16
+  },
+  {
+    "node": "Test statistic Z = X̄/S√n",
+    "description": "Test statistic Z = X̄/S√n",
+    "level": 3,
+    "page": 16
+  },
+  {
+    "node": "Rejection region {z>c}",
+    "description": "Rejection region {z>c}",
+    "level": 3,
+    "page": 16
+  },
+  {
+    "node": "Significance level α",
+    "description": "Significance level α",
+    "level": 3,
+    "page": 16
+  },
+  {
+    "node": "Critical value c = t_{n−1,α}",
+    "description": "Critical value c = t_{n−1,α}",
+    "level": 3,
+    "page": 16
+  },
+  {
+    "node": "p-value",
+    "description": "p-value",
+    "level": 2,
+    "page": 17
+  },
+  {
+    "node": "Definition",
+    "description": "Definition",
+    "level": 3,
+    "page": 17
+  },
+  {
+    "node": "Interpretation",
+    "description": "Interpretation",
+    "level": 3,
+    "page": 17
+  },
+  {
+    "node": "Calculation formula",
+    "description": "Calculation formula",
+    "level": 3,
+    "page": 17
+  },
+  {
+    "node": "Regression Modeling Introduction",
+    "description": "Regression Modeling Introduction",
+    "level": 2,
+    "page": 18
+  },
+  {
+    "node": "Scatter diagram",
+    "description": "Scatter diagram",
+    "level": 3,
+    "page": 18
+  },
+  {
+    "node": "Relationship suggestion",
+    "description": "Relationship suggestion",
+    "level": 3,
+    "page": 18
+  },
+  {
+    "node": "Regression Relationship",
+    "description": "Regression Relationship",
+    "level": 2,
+    "page": 19
+  },
+  {
+    "node": "Linear trend",
+    "description": "Linear trend",
+    "level": 3,
+    "page": 19
+  },
+  {
+    "node": "Linear Regression Model",
+    "description": "Linear Regression Model",
+    "level": 2,
+    "page": 20
+  },
+  {
+    "node": "Equation Y = β₀ + β₁X + ε",
+    "description": "Equation Y = β₀ + β₁X + ε",
+    "level": 3,
+    "page": 20
+  },
+  {
+    "node": "Intercept β₀",
+    "description": "Intercept β₀",
+    "level": 3,
+    "page": 20
+  },
+  {
+    "node": "Slope β₁",
+    "description": "Slope β₁",
+    "level": 3,
+    "page": 20
+  },
+  {
+    "node": "Error ε",
+    "description": "Error ε",
+    "level": 3,
+    "page": 20
+  },
+  {
+    "node": "Regression Model Properties",
+    "description": "Regression Model Properties",
+    "level": 2,
+    "page": 21
+  },
+  {
+    "node": "Conditional mean E(Y|X=x)=β₀+β₁x",
+    "description": "Conditional mean E(Y|X=x)=β₀+β₁x",
+    "level": 3,
+    "page": 21
+  },
+  {
+    "node": "Conditional variance Var(Y|X=x)=σ²",
+    "description": "Conditional variance Var(Y|X=x)=σ²",
+    "level": 3,
+    "page": 21
+  },
+  {
+    "node": "Interpretation of slope",
+    "description": "Interpretation of slope",
+    "level": 3,
+    "page": 21
+  },
+  {
+    "node": "Constant variance",
+    "description": "Constant variance",
+    "level": 3,
+    "page": 21
+  }
+]

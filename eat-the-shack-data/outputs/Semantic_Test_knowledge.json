@@ -1,0 +1,134 @@
+{
+  "concepts": [
+    {
+      "name": "Machine Learning",
+      "definition": "a field of AI that enables computers to learn from data without explicit programming",
+      "type": "term",
+      "context": "Machine Learning Basics",
+      "importance": 1,
+      "sources": [
+        "https://example.com/test-semantic"
+      ]
+    },
+    {
+      "name": "DL",
+      "definition": "a subset of machine learning using deep neural networks for complex pattern recognition",
+      "type": "term",
+      "context": "Deep Learning",
+      "importance": 1,
+      "sources": [
+        "https://example.com/test-semantic"
+      ]
+    },
+    {
+      "name": "Deep Learning",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 1,
+      "sources": [
+        "https://example.com/test-semantic"
+      ]
+    },
+    {
+      "name": "Test Semantic Merging",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 1 heading",
+      "importance": 1,
+      "sources": [
+        "https://example.com/test-semantic"
+      ]
+    },
+    {
+      "name": "Machine Learning Basics",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 1,
+      "sources": [
+        "https://example.com/test-semantic"
+      ]
+    },
+    {
+      "name": "ML",
+      "definition": "algorithms that can learn patterns from data and make predictions",
+      "type": "term",
+      "context": "Machine Learning Basics",
+      "importance": 1,
+      "sources": [
+        "https://example.com/test-semantic"
+      ]
+    },
+    {
+      "name": "Neural Network",
+      "definition": "a computing system inspired by biological neural networks",
+      "type": "term",
+      "context": "Neural Networks",
+      "importance": 1,
+      "sources": [
+        "https://example.com/test-semantic"
+      ]
+    },
+    {
+      "name": "Neural Networks",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 1,
+      "sources": [
+        "https://example.com/test-semantic"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Machine Learning Basics",
+      "target": "Test Semantic Merging",
+      "type": "IS_SUBTOPIC_OF",
+      "description": ""
+    },
+    {
+      "source": "Machine Learning",
+      "target": "Machine Learning Basics",
+      "type": "BELONGS_TO",
+      "description": ""
+    },
+    {
+      "source": "ML",
+      "target": "Machine Learning Basics",
+      "type": "BELONGS_TO",
+      "description": ""
+    },
+    {
+      "source": "Neural Networks",
+      "target": "Test Semantic Merging",
+      "type": "IS_SUBTOPIC_OF",
+      "description": ""
+    },
+    {
+      "source": "Neural Network",
+      "target": "Neural Networks",
+      "type": "BELONGS_TO",
+      "description": ""
+    },
+    {
+      "source": "Deep Learning",
+      "target": "Test Semantic Merging",
+      "type": "IS_SUBTOPIC_OF",
+      "description": ""
+    },
+    {
+      "source": "DL",
+      "target": "Deep Learning",
+      "type": "BELONGS_TO",
+      "description": ""
+    },
+    {
+      "source": "Machine Learning",
+      "target": "ML",
+      "type": "RELATED_TO",
+      "description": "Both under Machine Learning Basics"
+    }
+  ]
+}

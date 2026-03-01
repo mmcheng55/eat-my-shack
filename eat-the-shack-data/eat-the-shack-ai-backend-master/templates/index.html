@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PDF 内容提取 → 思维导图</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0f0f12;
+      --surface: #18181d;
+      --border: #2a2a32;
+      --text: #e8e8ec;
+      --muted: #8888a0;
+      --accent: #6ee7c7;
+      --accent-dim: #2dd4b4;
+      --err: #f87171;
+      --radius: 12px;
+      --shadow: 0 8px 32px rgba(0,0,0,0.4);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "DM Sans", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .layout {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      margin: 0 0 0.5rem;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .upload-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow);
+    }
+    .upload-zone {
+      border: 2px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 2.5rem;
+      text-align: center;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .upload-zone:hover, .upload-zone.dragover {
+      border-color: var(--accent-dim);
+      background: rgba(45, 212, 180, 0.06);
+    }
+    .upload-zone input { display: none; }
+    .upload-zone .icon {
+      font-size: 2.5rem;
+      margin-bottom: 0.75rem;
+      opacity: 0.9;
+    }
+    .upload-zone .hint {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 0.5rem;
+    }
+    .file-name {
+      margin-top: 0.75rem;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.85rem;
+      color: var(--accent);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.75rem 1.5rem;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--bg);
+      background: var(--accent);
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.1s;
+      margin-top: 1.25rem;
+    }
+    .btn:hover { background: var(--accent-dim); }
+    .btn:active { transform: scale(0.98); }
+    .btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      transform: none;
+    }
+    .status {
+      margin-top: 1rem;
+      min-height: 1.5rem;
+      font-size: 0.9rem;
+    }
+    .status.loading { color: var(--accent); }
+    .status.error { color: var(--err); }
+    .mindmap-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      margin-top: 2rem;
+      box-shadow: var(--shadow);
+    }
+    .mindmap-section h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 0 0 1rem;
+      color: var(--muted);
+    }
+    .mindmap-toolbar {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+    .mindmap-toolbar .btn-zoom {
+      padding: 0.4rem 0.75rem;
+      font-size: 0.85rem;
+      font-family: inherit;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .mindmap-toolbar .btn-zoom:hover {
+      background: var(--border);
+      color: var(--accent);
+    }
+    #mindmap-wrap {
+      width: 100%;
+      min-height: 480px;
+      max-height: 70vh;
+      border-radius: 8px;
+      overflow: auto;
+      background: var(--bg);
+    }
+    #mindmap-wrap svg {
+      display: block;
+      width: 100%;
+      min-width: 100%;
+      min-height: 480px;
+    }
+    /* 思维导图内文字改为白色，链接用强调色并可点击 */
+    #mindmap-wrap text,
+    #mindmap-wrap tspan {
+      fill: #fff !important;
+      color: #fff;
+    }
+    #mindmap-wrap a text,
+    #mindmap-wrap a tspan {
+      fill: var(--accent) !important;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+    .hidden { display: none !important; }
+
+    /* 底部生成进度条 */
+    .progress-section {
+      margin-top: 2rem;
+      padding: 1.25rem 1.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .progress-section.hidden { display: none !important; }
+    .progress-section h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin: 0 0 0.75rem;
+      color: var(--muted);
+    }
+    .progress-bar-wrap {
+      height: 8px;
+      background: var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+      margin-bottom: 0.5rem;
+    }
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent-dim), var(--accent));
+      border-radius: 4px;
+      transition: width 0.4s ease;
+    }
+    .progress-stage {
+      font-size: 0.85rem;
+      color: var(--text);
+    }
+
+    /* 计时器 */
+    .timer-section {
+      margin-top: 1.5rem;
+      padding: 1rem 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .timer-section.hidden { display: none !important; }
+    .timer-section h3 {
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin: 0 0 0.5rem;
+      color: var(--muted);
+    }
+    .timer-section .timer-line {
+      margin: 0.25rem 0;
+    }
+    .timer-section .timer-total {
+      margin-top: 0.5rem;
+      padding-top: 0.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* 错题分析 */
+    .mistake-section {
+      margin-top: 2rem;
+      padding: 1.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .mistake-section h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 0 0 0.5rem;
+      color: var(--text);
+    }
+    .mistake-section .hint {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+    .mistake-row {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.75rem;
+    }
+    .mistake-row .mistake-zone { flex: 1; min-width: 180px; }
+    .mistake-zone {
+      border: 2px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      text-align: center;
+      cursor: pointer;
+      margin-bottom: 0;
+    }
+    .mistake-zone:hover { border-color: var(--accent-dim); }
+    .mistake-zone input { display: none; }
+    .mistake-zone .file-name { font-size: 0.8rem; margin-top: 0.4rem; color: var(--accent); }
+    .mistake-result {
+      margin-top: 1rem;
+      padding: 1rem;
+      background: var(--bg);
+      border-radius: 8px;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      white-space: pre-wrap;
+    }
+    .mistake-result .nodes-list {
+      margin-top: 0.75rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border);
+    }
+    .mistake-result .node-item {
+      margin-bottom: 0.5rem;
+      color: var(--muted);
+    }
+    .mistake-result .node-item strong { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <header>
+      <h1>PDF 内容提取 → 思维导图</h1>
+      <p class="sub">上传 PDF，使用 AI 提取结构并生成思维导图</p>
+    </header>
+
+    <div class="upload-card">
+      <div class="upload-zone" id="dropZone">
+        <input type="file" id="fileInput" accept=".pdf,.jpg,.jpeg" />
+        <div class="icon">📄</div>
+        <div>点击或拖拽 PDF 或图片到此处</div>
+        <div class="hint">支持 .pdf、.jpg、.jpeg；思维导图生成需使用 PDF</div>
+        <div class="file-name" id="fileName"></div>
+      </div>
+      <div style="text-align: center;">
+        <button type="button" class="btn" id="submitBtn" disabled>生成思维导图</button>
+      </div>
+      <div class="status" id="status"></div>
+    </div>
+
+    <section class="mindmap-section hidden" id="mindmapSection">
+      <h2>思维导图</h2>
+      <div class="mindmap-toolbar">
+        <button type="button" class="btn-zoom" id="mindmapFit" title="适应画布，显示完整导图">适应画布</button>
+        <button type="button" class="btn-zoom" id="mindmapZoomIn" title="放大">放大</button>
+        <button type="button" class="btn-zoom" id="mindmapZoomOut" title="缩小">缩小</button>
+        <a href="#" class="btn-zoom" id="downloadMarkdownBtn" title="将思维导图 Markdown 保存到本地" style="display:none; text-decoration:none; color:inherit;">保存到本地</a>
+      </div>
+      <div id="mindmap-wrap">
+        <svg id="mindmap" style="width: 100%; height: 480px;"></svg>
+      </div>
+    </section>
+
+    <section class="progress-section hidden" id="progressSection">
+      <h3>生成进度</h3>
+      <div class="progress-bar-wrap">
+        <div class="progress-bar-fill" id="progressBarFill"></div>
+      </div>
+      <div class="progress-stage" id="progressStage">准备中…</div>
+    </section>
+
+    <section class="timer-section hidden" id="timerSection">
+      <h3>耗时统计</h3>
+      <div class="timer-line" id="timerBackend">后端：—</div>
+      <div class="timer-line" id="timerRender">渲染：—</div>
+      <div class="timer-line timer-total" id="timerTotal">总耗时：—</div>
+    </section>
+
+    <section class="mistake-section" id="mistakeSection">
+      <h2>错题分析</h2>
+      <p class="hint">请先上传 PDF 并生成思维导图，再分别上传「题目」和「错误解题步骤」两张图片，将一起发给 AI 分析并讲解。</p>
+      <div class="mistake-row">
+        <div class="mistake-zone" id="mistakeZoneQuestion">
+          <input type="file" id="mistakeInputQuestion" accept="image/*" />
+          <span>📋</span>
+          <div>题目</div>
+          <div class="file-name" id="mistakeFileNameQuestion"></div>
+        </div>
+        <div class="mistake-zone" id="mistakeZoneSolution">
+          <input type="file" id="mistakeInputSolution" accept="image/*" />
+          <span>✏️</span>
+          <div>错误解题步骤</div>
+          <div class="file-name" id="mistakeFileNameSolution"></div>
+        </div>
+      </div>
+      <button type="button" class="btn" id="mistakeBtn" disabled>分析错题</button>
+      <div class="status" id="mistakeStatus"></div>
+      <div class="mistake-result hidden" id="mistakeResult"></div>
+    </section>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="https://cdn.jsdelivr.net/npm/markmap-lib"></script>
+  <script src="https://cdn.jsdelivr.net/npm/markmap-view"></script>
+  <script>
+    const dropZone = document.getElementById("dropZone");
+    const fileInput = document.getElementById("fileInput");
+    const fileName = document.getElementById("fileName");
+    const submitBtn = document.getElementById("submitBtn");
+    const status = document.getElementById("status");
+    const mindmapSection = document.getElementById("mindmapSection");
+    const mindmapSvg = document.getElementById("mindmap");
+    const progressSection = document.getElementById("progressSection");
+    const progressBarFill = document.getElementById("progressBarFill");
+    const progressStage = document.getElementById("progressStage");
+    const timerSection = document.getElementById("timerSection");
+    const timerBackend = document.getElementById("timerBackend");
+    const timerRender = document.getElementById("timerRender");
+    const timerTotal = document.getElementById("timerTotal");
+
+    let selectedFile = null;
+    let progressTimer = null;
+    var currentMarkmap = null;
+    var mindmapScale = 1;
+    var lastPdfId = null;
+
+    document.getElementById("mindmapFit").addEventListener("click", function() {
+      if (currentMarkmap && typeof currentMarkmap.fit === "function") {
+        try { requestAnimationFrame(function() { currentMarkmap.fit(); }); } catch (e) {}
+      }
+    });
+    document.getElementById("mindmapZoomIn").addEventListener("click", function() {
+      if (currentMarkmap && typeof currentMarkmap.rescale === "function") {
+        mindmapScale *= 1.25;
+        try { currentMarkmap.rescale(mindmapScale); } catch (e) {}
+      }
+    });
+    document.getElementById("mindmapZoomOut").addEventListener("click", function() {
+      if (currentMarkmap && typeof currentMarkmap.rescale === "function") {
+        mindmapScale /= 1.25;
+        if (mindmapScale < 0.1) mindmapScale = 0.1;
+        try { currentMarkmap.rescale(mindmapScale); } catch (e) {}
+      }
+    });
+
+    dropZone.addEventListener("click", () => fileInput.click());
+    dropZone.addEventListener("dragover", (e) => {
+      e.preventDefault();
+      dropZone.classList.add("dragover");
+    });
+    dropZone.addEventListener("dragleave", () => dropZone.classList.remove("dragover"));
+    dropZone.addEventListener("drop", (e) => {
+      e.preventDefault();
+      dropZone.classList.remove("dragover");
+      const f = e.dataTransfer?.files?.[0];
+      if (f && /\.(pdf|jpe?g)$/i.test(f.name)) setFile(f);
+    });
+    fileInput.addEventListener("change", () => {
+      const f = fileInput.files?.[0];
+      if (f) setFile(f);
+    });
+
+    function setFile(file) {
+      selectedFile = file;
+      fileName.textContent = file.name;
+      submitBtn.disabled = false;
+      status.textContent = "";
+    }
+
+    function startProgress() {
+      progressSection.classList.remove("hidden");
+      progressBarFill.style.width = "0%";
+      progressStage.textContent = "正在上传 PDF…";
+      var p = 0;
+      var stages = [
+        [15, "正在上传 PDF…"],
+        [30, "正在提取文本…"],
+        [50, "正在调用 AI 分析…"],
+        [70, "正在生成思维导图结构…"],
+        [85, "即将完成…"],
+      ];
+      var i = 0;
+      progressTimer = setInterval(function() {
+        if (i < stages.length) {
+          p = stages[i][0];
+          progressBarFill.style.width = p + "%";
+          progressStage.textContent = stages[i][1];
+          i++;
+        }
+      }, 1200);
+    }
+
+    function finishProgress(success) {
+      if (progressTimer) {
+        clearInterval(progressTimer);
+        progressTimer = null;
+      }
+      progressBarFill.style.width = success ? "100%" : "0%";
+      progressStage.textContent = success ? "生成完成" : "已停止";
+      if (!success) setTimeout(function() { progressSection.classList.add("hidden"); }, 1500);
+      else setTimeout(function() { progressSection.classList.add("hidden"); }, 800);
+    }
+
+    function showTimings(backendTimings, renderMs, totalMs) {
+      timerSection.classList.remove("hidden");
+      if (backendTimings) {
+        var s = "后端：提取 " + backendTimings.pdf_extract + "s | API " + backendTimings.api_call + "s | 链接 " + backendTimings.add_links + "s | 合计 " + backendTimings.total_backend + "s";
+        timerBackend.textContent = s;
+      } else {
+        timerBackend.textContent = "后端：—";
+      }
+      timerRender.textContent = "渲染：" + (renderMs != null ? (renderMs / 1000).toFixed(2) + "s" : "—");
+      timerTotal.textContent = "总耗时：" + (totalMs != null ? (totalMs / 1000).toFixed(2) + "s" : "—");
+    }
+
+    submitBtn.addEventListener("click", async () => {
+      if (!selectedFile) return;
+      submitBtn.disabled = true;
+      status.textContent = "";
+      status.className = "status";
+      timerSection.classList.add("hidden");
+      var totalStart = Date.now();
+      startProgress();
+
+      const form = new FormData();
+      form.append("file", selectedFile);
+
+      try {
+        const res = await fetch("/api/upload", {
+          method: "POST",
+          body: form,
+        });
+        var text = await res.text();
+        var data = null;
+        try {
+          data = text ? JSON.parse(text) : null;
+        } catch (parseErr) {
+          finishProgress(false);
+          if (text && (text.indexOf("<!doctype") !== -1 || text.indexOf("<!DOCTYPE") !== -1)) {
+            status.textContent = "服务器返回了错误页面（非 JSON），可能是接口异常或 500 错误。请查看运行 py app.py 的终端中的报错信息。";
+          } else {
+            status.textContent = "响应解析失败：" + (parseErr.message || String(parseErr));
+          }
+          status.className = "status error";
+          submitBtn.disabled = false;
+          return;
+        }
+
+        if (!data || !data.ok) {
+          finishProgress(false);
+          status.textContent = (data && data.error) ? data.error : "请求失败";
+          status.className = "status error";
+          submitBtn.disabled = false;
+          return;
+        }
+
+        progressBarFill.style.width = "95%";
+        progressStage.textContent = "正在渲染思维导图…";
+        var renderStart = Date.now();
+        renderMindmap(data.markdown, function() {
+          var renderEnd = Date.now();
+          var totalEnd = Date.now();
+          finishProgress(true);
+          status.textContent = "";
+          status.className = "status";
+          mindmapSection.classList.remove("hidden");
+          submitBtn.disabled = false;
+          if (data.pdf_id) {
+            lastPdfId = data.pdf_id;
+            var dlBtn = document.getElementById("downloadMarkdownBtn");
+            if (dlBtn) {
+              dlBtn.href = "/api/download/" + data.pdf_id + "/markdown";
+              dlBtn.download = "mindmap-" + data.pdf_id + ".md";
+              dlBtn.style.display = "";
+            }
+          }
+          showTimings(data.timings, renderEnd - renderStart, totalEnd - totalStart);
+        });
+      } catch (e) {
+        finishProgress(false);
+        var msg = e.message || String(e);
+        if (msg === "Failed to fetch" || msg.indexOf("fetch") !== -1) {
+          status.textContent = "无法连接服务器（Failed to fetch）。请确认：1) 已在项目目录运行 py app.py；2) 用浏览器打开 http://127.0.0.1:5000 访问（不要用文件路径打开页面）；3) 防火墙未拦截 5000 端口。";
+        } else {
+          status.textContent = "网络错误：" + msg;
+        }
+        status.className = "status error";
+        submitBtn.disabled = false;
+      }
+    });
+
+    var mistakeZoneQuestion = document.getElementById("mistakeZoneQuestion");
+    var mistakeZoneSolution = document.getElementById("mistakeZoneSolution");
+    var mistakeInputQuestion = document.getElementById("mistakeInputQuestion");
+    var mistakeInputSolution = document.getElementById("mistakeInputSolution");
+    var mistakeFileNameQuestion = document.getElementById("mistakeFileNameQuestion");
+    var mistakeFileNameSolution = document.getElementById("mistakeFileNameSolution");
+    var mistakeBtn = document.getElementById("mistakeBtn");
+    var mistakeStatus = document.getElementById("mistakeStatus");
+    var mistakeResult = document.getElementById("mistakeResult");
+    var mistakeFileQuestion = null;
+    var mistakeFileSolution = null;
+    function updateMistakeBtn() {
+      mistakeBtn.disabled = !(mistakeFileQuestion && mistakeFileSolution);
+    }
+    mistakeZoneQuestion.addEventListener("click", function() { mistakeInputQuestion.click(); });
+    mistakeZoneSolution.addEventListener("click", function() { mistakeInputSolution.click(); });
+    mistakeInputQuestion.addEventListener("change", function() {
+      var f = mistakeInputQuestion.files && mistakeInputQuestion.files[0];
+      mistakeFileQuestion = f || null;
+      mistakeFileNameQuestion.textContent = f ? f.name : "";
+      updateMistakeBtn();
+      mistakeStatus.textContent = "";
+      mistakeResult.classList.add("hidden");
+    });
+    mistakeInputSolution.addEventListener("change", function() {
+      var f = mistakeInputSolution.files && mistakeInputSolution.files[0];
+      mistakeFileSolution = f || null;
+      mistakeFileNameSolution.textContent = f ? f.name : "";
+      updateMistakeBtn();
+      mistakeStatus.textContent = "";
+      mistakeResult.classList.add("hidden");
+    });
+    mistakeBtn.addEventListener("click", async function() {
+      if (!mistakeFileQuestion || !mistakeFileSolution) return;
+      if (!lastPdfId) {
+        mistakeStatus.textContent = "请先上传 PDF 并生成思维导图，再分析错题。";
+        mistakeStatus.className = "status error";
+        return;
+      }
+      mistakeBtn.disabled = true;
+      mistakeStatus.textContent = "正在分析错题…";
+      mistakeStatus.className = "status loading";
+      mistakeResult.classList.add("hidden");
+      var form = new FormData();
+      form.append("image_question", mistakeFileQuestion);
+      form.append("image_solution", mistakeFileSolution);
+      form.append("pdf_id", lastPdfId);
+      try {
+        var res = await fetch("/api/analyze-mistake", { method: "POST", body: form });
+        var text = await res.text();
+        var data = null;
+        try { data = text ? JSON.parse(text) : null; } catch (e) { data = null; }
+        if (!data || !data.ok) {
+          mistakeStatus.textContent = (data && data.error) || "分析失败";
+          mistakeStatus.className = "status error";
+          mistakeBtn.disabled = false;
+          return;
+        }
+        mistakeStatus.textContent = "";
+        mistakeStatus.className = "status";
+        function esc(s) {
+          var t = String(s == null ? "" : s);
+          return t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+        }
+        var html = esc(data.explanation || "").replace(/\n/g, "<br>");
+        if (data.matched_nodes && data.matched_nodes.length) {
+          html += '<div class="nodes-list"><strong>涉及知识点（node + description）：</strong>';
+          data.matched_nodes.forEach(function(item) {
+            html += '<div class="node-item"><strong>' + esc(item.node) + '</strong>（第' + esc(item.page) + '页）<br>' + esc(item.description) + '</div>';
+          });
+          html += "</div>";
+        }
+        mistakeResult.innerHTML = html;
+        mistakeResult.classList.remove("hidden");
+      } catch (e) {
+        mistakeStatus.textContent = "请求失败：" + (e.message || String(e));
+        mistakeStatus.className = "status error";
+      }
+      mistakeBtn.disabled = false;
+    });
+
+    function renderMindmap(markdown, onDone) {
+      if (!markdown || !window.markmap) {
+        if (onDone) onDone();
+        return;
+      }
+      const { Transformer } = window.markmap;
+      const { Markmap, loadCSS, loadJS } = window.markmap;
+
+      const transformer = new Transformer();
+      const { root, features } = transformer.transform(markdown);
+      const assets = transformer.getUsedAssets(features);
+
+      if (assets?.styles) {
+        assets.styles.forEach((href) => loadCSS(href));
+      }
+      if (assets?.scripts) {
+        loadJS(assets.scripts, { getMarkmap: () => window.markmap }).catch(function() {});
+      }
+
+      mindmapSvg.innerHTML = "";
+      try {
+        currentMarkmap = Markmap.create(mindmapSvg, null, root);
+        mindmapScale = 1;
+        // 思维导图中的链接在新窗口打开，指向 PDF 对应页；渲染完成后再计时
+        setTimeout(function() {
+          var wrap = document.getElementById("mindmap-wrap");
+          if (wrap) {
+            wrap.querySelectorAll("a[href]").forEach(function(a) {
+              a.setAttribute("target", "_blank");
+              a.setAttribute("rel", "noopener noreferrer");
+            });
+          }
+          if (currentMarkmap && typeof currentMarkmap.fit === "function") {
+            try { requestAnimationFrame(function() { currentMarkmap.fit(); }); } catch (e) {}
+          }
+          if (onDone) onDone();
+        }, 200);
+      } catch (err) {
+        status.textContent = "思维导图渲染失败：" + (err.message || String(err));
+        status.className = "status error";
+        if (onDone) onDone();
+      }
+    }
+  </script>
+</body>
+</html>

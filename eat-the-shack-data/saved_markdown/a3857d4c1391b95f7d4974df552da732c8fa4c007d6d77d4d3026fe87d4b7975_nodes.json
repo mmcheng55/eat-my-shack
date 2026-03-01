@@ -1,0 +1,268 @@
+[
+  {
+    "node": "MATH2012 Assignment 2",
+    "description": "MATH2012 Assignment 2",
+    "level": 1,
+    "page": 1,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=1"
+  },
+  {
+    "node": "Instructions",
+    "description": "- Submit PDF, no late work",
+    "level": 2,
+    "page": 1,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=1"
+  },
+  {
+    "node": "References",
+    "description": "- Math Proofs: Chapter 0",
+    "level": 2,
+    "page": 2,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=2"
+  },
+  {
+    "node": "Required Questions",
+    "description": "- Q 2(c)",
+    "level": 2,
+    "page": 2,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=2"
+  },
+  {
+    "node": "Chapter 2 – Logic & Quantifiers",
+    "description": "Chapter 2 – Logic & Quantifiers",
+    "level": 2,
+    "page": 3,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=3"
+  },
+  {
+    "node": "Q 1: Truth Tables",
+    "description": "- (¬P)∨(¬Q)",
+    "level": 3,
+    "page": 3,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=3"
+  },
+  {
+    "node": "Q 2: Implication Proofs",
+    "description": "- (P→Q)∧P ⇒ Q",
+    "level": 3,
+    "page": 3,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=3"
+  },
+  {
+    "node": "Q 3: Open Statements",
+    "description": "- P(x): ≥ 80 % lectures",
+    "level": 3,
+    "page": 3,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=3"
+  },
+  {
+    "node": "Chapter 2 – Symbolic Translation",
+    "description": "Chapter 2 – Symbolic Translation",
+    "level": 2,
+    "page": 3,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=3"
+  },
+  {
+    "node": "Q 4: Quantified Statements",
+    "description": "- Sum of any two integers is integer",
+    "level": 3,
+    "page": 3,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=3"
+  },
+  {
+    "node": "Q 5: Upper Bounds",
+    "description": "- α not upper bound of A",
+    "level": 3,
+    "page": 3,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=3"
+  },
+  {
+    "node": "Q 6: Open Set",
+    "description": "- A not open",
+    "level": 3,
+    "page": 3,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=3"
+  },
+  {
+    "node": "Q 7: Negations",
+    "description": "- Total order of reals",
+    "level": 3,
+    "page": 3,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=3"
+  },
+  {
+    "node": "Chapter 2 – Vector & Function Negations",
+    "description": "Chapter 2 – Vector & Function Negations",
+    "level": 2,
+    "page": 4,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=4"
+  },
+  {
+    "node": "Q 8: Vector Statements",
+    "description": "- (i) Span of v₁,v₂,v₃",
+    "level": 3,
+    "page": 4,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=4"
+  },
+  {
+    "node": "Q 9: Implication with Quantifiers",
+    "description": "- ∀x∈S, (P→Q) ⇒ (∀x∈S,P)→(∀x∈S,Q)",
+    "level": 3,
+    "page": 4,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=4"
+  },
+  {
+    "node": "Q 10: Tautology",
+    "description": "- ∀x∈S,(P∨Q) ∨ ∃x∈S,¬Q",
+    "level": 3,
+    "page": 4,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=4"
+  },
+  {
+    "node": "Chapter 3 – Number Theory & Set Theory",
+    "description": "Chapter 3 – Number Theory & Set Theory",
+    "level": 2,
+    "page": 5,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5"
+  },
+  {
+    "node": "Q 11: Parity Proofs",
+    "description": "- Even+Even even",
+    "level": 3,
+    "page": 5,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5"
+  },
+  {
+    "node": "Q 12: Rational Numbers",
+    "description": "- Sum of rationals rational",
+    "level": 3,
+    "page": 5,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5"
+  },
+  {
+    "node": "Q 13: Modulo Transitivity",
+    "description": "- a≡b (mod n) & b≡c (mod n) ⇒ a≡c (mod n)",
+    "level": 3,
+    "page": 5,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5"
+  },
+  {
+    "node": "Q 14: Modulo Exponentiation",
+    "description": "- a≡b (mod n) ⇒ aᶜ≡bᶜ (mod n)",
+    "level": 3,
+    "page": 5,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5"
+  },
+  {
+    "node": "Q 15: Modulo Square",
+    "description": "- a≡b (mod n) ⇒ a²≡b² (mod n)",
+    "level": 3,
+    "page": 5,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5"
+  },
+  {
+    "node": "Q 16: Modulo 6 → 3",
+    "description": "- a≡b (mod 6) ⇒ a≡b (mod 3)",
+    "level": 3,
+    "page": 5,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5"
+  },
+  {
+    "node": "Q 17: Set Identities",
+    "description": "- (A∪B)\\C = (A\\C)∪(B\\C)",
+    "level": 3,
+    "page": 5,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5"
+  },
+  {
+    "node": "Q 18: Difference & Symmetric Difference",
+    "description": "- A\\B = A∩Bᶜ",
+    "level": 3,
+    "page": 5,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5"
+  },
+  {
+    "node": "Q 19: Inclusion Statements",
+    "description": "- (i) A∩B⊆C∩D ⇒ A⊆C & B⊆D",
+    "level": 3,
+    "page": 5,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5"
+  },
+  {
+    "node": "Chapter 4 – Advanced Set & Congruence",
+    "description": "Chapter 4 – Advanced Set & Congruence",
+    "level": 2,
+    "page": 6,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=6"
+  },
+  {
+    "node": "Q 20: Condition for A\\X = B",
+    "description": "- Necessary & sufficient condition on A,B",
+    "level": 3,
+    "page": 6,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=6"
+  },
+  {
+    "node": "Q 21: Power Set Properties",
+    "description": "- (a) A⊆B ⇔ P(A)⊆P(B)",
+    "level": 3,
+    "page": 6,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=6"
+  },
+  {
+    "node": "Q 22: Equality of Congruence Sets",
+    "description": "- A = {(x,y): x≡y (mod 6)}",
+    "level": 3,
+    "page": 6,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=6"
+  },
+  {
+    "node": "Q 23: Prime Modulo 6",
+    "description": "- Prime n>3 ⇒ n≡1 or 5 (mod 6)",
+    "level": 3,
+    "page": 6,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=6"
+  },
+  {
+    "node": "Q 24: Square Modulo 3",
+    "description": "- n²≠n (mod 3) ⇔ n≠0,1 (mod 3)",
+    "level": 3,
+    "page": 6,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=6"
+  },
+  {
+    "node": "Q 25: 5ⁿ ≡ 1 (mod 8)",
+    "description": "- Necessary & sufficient condition on n",
+    "level": 3,
+    "page": 6,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=6"
+  },
+  {
+    "node": "Q 26: Congruence of Squares",
+    "description": "- (a) n²≡0 or 1 (mod 3)",
+    "level": 3,
+    "page": 6,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=6"
+  },
+  {
+    "node": "Q 27: Difference of Squares",
+    "description": "- m²–n² ≠ 2026 for all m,n∈ℤ",
+    "level": 3,
+    "page": 6,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=6"
+  },
+  {
+    "node": "Q 28: Fermat Little Theorem (mod 7)",
+    "description": "- n⁷ ≡ n (mod 7)",
+    "level": 3,
+    "page": 6,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=6"
+  },
+  {
+    "node": "Q 29: Congruence 1+2n+4n (mod 7)",
+    "description": "- If n≠0 (mod 3) ⇒ 1+2n+4n ≡ 0 (mod 7)",
+    "level": 3,
+    "page": 6,
+    "link": "uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=6"
+  }
+]

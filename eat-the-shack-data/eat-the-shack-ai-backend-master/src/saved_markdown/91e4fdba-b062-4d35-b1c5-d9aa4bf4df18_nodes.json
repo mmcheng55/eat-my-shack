@@ -1,0 +1,80 @@
+[
+  {
+    "node": "Chapter 2. Simple Linear Regression",
+    "description": "Chapter 2. Simple Linear Regression",
+    "level": 1,
+    "page": 1
+  },
+  {
+    "node": "Simple linear regression model",
+    "description": "- Yi = β₀ + β₁Xi + εᵢ",
+    "level": 2,
+    "page": 2
+  },
+  {
+    "node": "Mathematical expressions",
+    "description": "- E(Yᵢ|Xᵢ)=β₀+β₁Xᵢ",
+    "level": 2,
+    "page": 3
+  },
+  {
+    "node": "Least‑squares estimation",
+    "description": "- Minimize S(β₀,β₁)=∑(Yᵢ−β₀−β₁Xᵢ)²",
+    "level": 2,
+    "page": 4
+  },
+  {
+    "node": "Normal equations & solution",
+    "description": "- nβ̂₀+β̂₁∑Xᵢ=∑Yᵢ",
+    "level": 2,
+    "page": 5
+  },
+  {
+    "node": "Illustration of least‑squares fit (第6–7页)",
+    "description": "- Scatter plot with fitted line",
+    "level": 2,
+    "page": 6
+  },
+  {
+    "node": "Alternative derivation without differentiation (第8–9页)",
+    "description": "- Rewrite S using ˜β₀=β₀+β₁X̄",
+    "level": 2,
+    "page": 8
+  },
+  {
+    "node": "Example: CEO salary vs ROE (第10–12页)",
+    "description": "- Data: 15 observations (ROE, salary)",
+    "level": 2,
+    "page": 10
+  },
+  {
+    "node": "Properties of estimators (第13–15页)",
+    "description": "- β̂₁ = ∑cᵢYᵢ, cᵢ = (Xᵢ−X̄)/S_xx",
+    "level": 2,
+    "page": 4
+  },
+  {
+    "node": "Variance of β̂₀",
+    "description": "- Var(β̂₀)=σ²(1/n + X̄²/S_xx)",
+    "level": 2,
+    "page": 16
+  },
+  {
+    "node": "Gauss–Markov theorem",
+    "description": "- Least‑squares estimators are BLUE (best linear unbiased)",
+    "level": 2,
+    "page": 17
+  },
+  {
+    "node": "Estimation of error variance (第18–19页)",
+    "description": "- Residuals: eᵢ = Yᵢ−ŷᵢ",
+    "level": 2,
+    "page": 18
+  },
+  {
+    "node": "Review of interval estimation (第20–21页)",
+    "description": "- Confidence interval (θ̂₁, θ̂₂) with P(θ̂₁<θ<θ̂₂)=1−α",
+    "level": 2,
+    "page": 20
+  }
+]

@@ -1,0 +1,188 @@
+[
+  {
+    "node": "AMA3602 APPLIED LINEAR MODELS",
+    "description": "AMA3602 APPLIED LINEAR MODELS",
+    "level": 1,
+    "page": 1
+  },
+  {
+    "node": "Chapter 1. Preliminaries",
+    "description": "Chapter 1. Preliminaries",
+    "level": 2,
+    "page": 1
+  },
+  {
+    "node": "Normal Distribution",
+    "description": "Normal Distribution",
+    "level": 3,
+    "page": 2
+  },
+  {
+    "node": "Definition (pdf, mean, variance)",
+    "description": "Definition (pdf, mean, variance)",
+    "level": 4,
+    "page": 2
+  },
+  {
+    "node": "Properties (linear transform, sum, standard normal)",
+    "description": "Properties (linear transform, sum, standard normal)",
+    "level": 4,
+    "page": 3
+  },
+  {
+    "node": "Symmetry & variance effect",
+    "description": "Symmetry & variance effect",
+    "level": 4,
+    "page": 4
+  },
+  {
+    "node": "Standard Normal Distribution",
+    "description": "Standard Normal Distribution",
+    "level": 3,
+    "page": 5
+  },
+  {
+    "node": "Density ϕ(z)",
+    "description": "Density ϕ(z)",
+    "level": 4,
+    "page": 5
+  },
+  {
+    "node": "CDF Φ(z) (no closed form)",
+    "description": "CDF Φ(z) (no closed form)",
+    "level": 4,
+    "page": 5
+  },
+  {
+    "node": "Chi‑square Distribution",
+    "description": "Chi‑square Distribution",
+    "level": 3,
+    "page": 6
+  },
+  {
+    "node": "Definition (pdf, Γ function)",
+    "description": "Definition (pdf, Γ function)",
+    "level": 4,
+    "page": 6
+  },
+  {
+    "node": "Densities for ν=1,3,5,7",
+    "description": "Densities for ν=1,3,5,7",
+    "level": 4,
+    "page": 7
+  },
+  {
+    "node": "Properties (mean ν, var 2ν, relation to normal, additivity)",
+    "description": "Properties (mean ν, var 2ν, relation to normal, additivity)",
+    "level": 4,
+    "page": 8
+  },
+  {
+    "node": "Sample variance χ² relation (n‑1)S²/σ²",
+    "description": "Sample variance χ² relation (n‑1)S²/σ²",
+    "level": 4,
+    "page": 9
+  },
+  {
+    "node": "t‑Distribution",
+    "description": "t‑Distribution",
+    "level": 3,
+    "page": 10
+  },
+  {
+    "node": "Definition (Z/√(V/ν))",
+    "description": "Definition (Z/√(V/ν))",
+    "level": 4,
+    "page": 10
+  },
+  {
+    "node": "Density formula",
+    "description": "Density formula",
+    "level": 4,
+    "page": 10
+  },
+  {
+    "node": "Convergence to normal",
+    "description": "Convergence to normal",
+    "level": 4,
+    "page": 11
+  },
+  {
+    "node": "t from sample mean (¯X‑µ)/(S/√n) (第12‑13页)",
+    "description": "t from sample mean (¯X‑µ)/(S/√n) (第12‑13页)",
+    "level": 4,
+    "page": 2
+  },
+  {
+    "node": "F‑Distribution",
+    "description": "F‑Distribution",
+    "level": 3,
+    "page": 14
+  },
+  {
+    "node": "Definition (U/ν₁)/(V/ν₂)",
+    "description": "Definition (U/ν₁)/(V/ν₂)",
+    "level": 4,
+    "page": 14
+  },
+  {
+    "node": "Density formula",
+    "description": "Density formula",
+    "level": 4,
+    "page": 14
+  },
+  {
+    "node": "Relation to t (T² ~ F₁,ν)",
+    "description": "Relation to t (T² ~ F₁,ν)",
+    "level": 4,
+    "page": 14
+  },
+  {
+    "node": "Hypothesis Testing",
+    "description": "Hypothesis Testing",
+    "level": 3,
+    "page": 15
+  },
+  {
+    "node": "Elements of testing (population model, H₀, H₁, test statistic, rejection region, significance level)",
+    "description": "Elements of testing (population model, H₀, H₁, test statistic, rejection region, significance level)",
+    "level": 4,
+    "page": 15
+  },
+  {
+    "node": "Example: test µ=0 vs µ>0",
+    "description": "Example: test µ=0 vs µ>0",
+    "level": 4,
+    "page": 16
+  },
+  {
+    "node": "p‑value definition and calculation",
+    "description": "p‑value definition and calculation",
+    "level": 4,
+    "page": 17
+  },
+  {
+    "node": "Regression Modeling",
+    "description": "Regression Modeling",
+    "level": 3,
+    "page": 18
+  },
+  {
+    "node": "Scatter diagram (relationship between GPA and income) (第18‑19页)",
+    "description": "Scatter diagram (relationship between GPA and income) (第18‑19页)",
+    "level": 4,
+    "page": 18
+  },
+  {
+    "node": "Linear model Y = β₀ + β₁X + ε",
+    "description": "Linear model Y = β₀ + β₁X + ε",
+    "level": 4,
+    "page": 20
+  },
+  {
+    "node": "Interpretation of mean and variance of Y | X",
+    "description": "Interpretation of mean and variance of Y | X",
+    "level": 4,
+    "page": 21
+  }
+]

@@ -1,0 +1,344 @@
+[
+  {
+    "node": "Multiple Linear Regression (Chapter 3)",
+    "description": "Multiple Linear Regression (Chapter 3)",
+    "level": 1,
+    "page": 1
+  },
+  {
+    "node": "Covariance",
+    "description": "Covariance",
+    "level": 2,
+    "page": 2
+  },
+  {
+    "node": "定义",
+    "description": "定义",
+    "level": 3,
+    "page": 2
+  },
+  {
+    "node": "性质",
+    "description": "性质",
+    "level": 3,
+    "page": 2
+  },
+  {
+    "node": "独立性",
+    "description": "独立性",
+    "level": 3,
+    "page": 2
+  },
+  {
+    "node": "Illustrations of Covariance",
+    "description": "Illustrations of Covariance",
+    "level": 2,
+    "page": 3
+  },
+  {
+    "node": "正协方差示意",
+    "description": "正协方差示意",
+    "level": 3,
+    "page": 3
+  },
+  {
+    "node": "负协方差示意",
+    "description": "负协方差示意",
+    "level": 3,
+    "page": 4
+  },
+  {
+    "node": "零协方差示意",
+    "description": "零协方差示意",
+    "level": 3,
+    "page": 5
+  },
+  {
+    "node": "Expectation of Random Vectors",
+    "description": "Expectation of Random Vectors",
+    "level": 2,
+    "page": 6
+  },
+  {
+    "node": "定义",
+    "description": "定义",
+    "level": 3,
+    "page": 6
+  },
+  {
+    "node": "线性性",
+    "description": "线性性",
+    "level": 3,
+    "page": 6
+  },
+  {
+    "node": "Variance of Random Vectors",
+    "description": "Variance of Random Vectors",
+    "level": 2,
+    "page": 7
+  },
+  {
+    "node": "和的方差",
+    "description": "和的方差",
+    "level": 3,
+    "page": 7
+  },
+  {
+    "node": "方差-协方差矩阵",
+    "description": "方差-协方差矩阵",
+    "level": 3,
+    "page": 8
+  },
+  {
+    "node": "Var(AX)",
+    "description": "Var(AX)",
+    "level": 3,
+    "page": 8
+  },
+  {
+    "node": "Multiple Linear Regression Model",
+    "description": "Multiple Linear Regression Model",
+    "level": 2,
+    "page": 9
+  },
+  {
+    "node": "模型方程",
+    "description": "模型方程",
+    "level": 3,
+    "page": 9
+  },
+  {
+    "node": "假设",
+    "description": "假设",
+    "level": 3,
+    "page": 9
+  },
+  {
+    "node": "条件期望",
+    "description": "条件期望",
+    "level": 3,
+    "page": 9
+  },
+  {
+    "node": "条件效应",
+    "description": "条件效应",
+    "level": 3,
+    "page": 9
+  },
+  {
+    "node": "Extended Models",
+    "description": "Extended Models",
+    "level": 2,
+    "page": 10
+  },
+  {
+    "node": "交互项",
+    "description": "交互项",
+    "level": 3,
+    "page": 10
+  },
+  {
+    "node": "多项式项",
+    "description": "多项式项",
+    "level": 3,
+    "page": 10
+  },
+  {
+    "node": "解释",
+    "description": "解释",
+    "level": 3,
+    "page": 11
+  },
+  {
+    "node": "Illustrations of Regression Models",
+    "description": "Illustrations of Regression Models",
+    "level": 2,
+    "page": 12
+  },
+  {
+    "node": "Y = X₁ + X₂",
+    "description": "Y = X₁ + X₂",
+    "level": 3,
+    "page": 12
+  },
+  {
+    "node": "Y = X₁ + X₂ + X₁X₂",
+    "description": "Y = X₁ + X₂ + X₁X₂",
+    "level": 3,
+    "page": 13
+  },
+  {
+    "node": "Illustration of Higher-Order Terms",
+    "description": "Illustration of Higher-Order Terms",
+    "level": 2,
+    "page": 14
+  },
+  {
+    "node": "Y = –X₁² + X₁ – X₂² + X₂ + X₁X₂",
+    "description": "Y = –X₁² + X₁ – X₂² + X₂ + X₁X₂",
+    "level": 3,
+    "page": 14
+  },
+  {
+    "node": "Least‑Squares Estimation",
+    "description": "Least‑Squares Estimation",
+    "level": 2,
+    "page": 15
+  },
+  {
+    "node": "S(β) 函数",
+    "description": "S(β) 函数",
+    "level": 3,
+    "page": 15
+  },
+  {
+    "node": "正态方程",
+    "description": "正态方程",
+    "level": 3,
+    "page": 15
+  },
+  {
+    "node": "Matrix Form and Solution",
+    "description": "Matrix Form and Solution",
+    "level": 2,
+    "page": 16
+  },
+  {
+    "node": "矩阵表示",
+    "description": "矩阵表示",
+    "level": 3,
+    "page": 16
+  },
+  {
+    "node": "正态方程",
+    "description": "正态方程",
+    "level": 3,
+    "page": 16
+  },
+  {
+    "node": "β̂ = (XᵀX)⁻¹XᵀY",
+    "description": "β̂ = (XᵀX)⁻¹XᵀY",
+    "level": 3,
+    "page": 17
+  },
+  {
+    "node": "Conditions for Estimator",
+    "description": "Conditions for Estimator",
+    "level": 2,
+    "page": 18
+  },
+  {
+    "node": "可逆性",
+    "description": "可逆性",
+    "level": 3,
+    "page": 18
+  },
+  {
+    "node": "线性独立性",
+    "description": "线性独立性",
+    "level": 3,
+    "page": 19
+  },
+  {
+    "node": "Wage Data Example",
+    "description": "Wage Data Example",
+    "level": 2,
+    "page": 20
+  },
+  {
+    "node": "变量",
+    "description": "变量",
+    "level": 3,
+    "page": 20
+  },
+  {
+    "node": "模型",
+    "description": "模型",
+    "level": 3,
+    "page": 20
+  },
+  {
+    "node": "Data and Computation",
+    "description": "Data and Computation",
+    "level": 2,
+    "page": 21
+  },
+  {
+    "node": "X 矩阵",
+    "description": "X 矩阵",
+    "level": 3,
+    "page": 21
+  },
+  {
+    "node": "Y 向量",
+    "description": "Y 向量",
+    "level": 3,
+    "page": 21
+  },
+  {
+    "node": "XᵀX",
+    "description": "XᵀX",
+    "level": 3,
+    "page": 22
+  },
+  {
+    "node": "XᵀY",
+    "description": "XᵀY",
+    "level": 3,
+    "page": 22
+  },
+  {
+    "node": "β̂",
+    "description": "β̂",
+    "level": 3,
+    "page": 22
+  },
+  {
+    "node": "Properties of Least‑Squares Estimators",
+    "description": "Properties of Least‑Squares Estimators",
+    "level": 2,
+    "page": 23
+  },
+  {
+    "node": "无偏性",
+    "description": "无偏性",
+    "level": 3,
+    "page": 23
+  },
+  {
+    "node": "方差-协方差矩阵",
+    "description": "方差-协方差矩阵",
+    "level": 3,
+    "page": 24
+  },
+  {
+    "node": "Estimation of σ²",
+    "description": "Estimation of σ²",
+    "level": 2,
+    "page": 25
+  },
+  {
+    "node": "残差与 SSRes",
+    "description": "残差与 SSRes",
+    "level": 3,
+    "page": 25
+  },
+  {
+    "node": "自由度",
+    "description": "自由度",
+    "level": 3,
+    "page": 25
+  },
+  {
+    "node": "MSRes = σ̂²",
+    "description": "MSRes = σ̂²",
+    "level": 3,
+    "page": 26
+  },
+  {
+    "node": "示例计算",
+    "description": "示例计算",
+    "level": 3,
+    "page": 27
+  }
+]

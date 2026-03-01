@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Knowledge Graph Batch Processing - Results Dashboard</title>
+    <style>
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu,
+          sans-serif;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+        background: #f5f5f5;
+      }
+      .header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 40px;
+        border-radius: 10px;
+        margin-bottom: 30px;
+      }
+      .header h1 {
+        margin: 0 0 10px 0;
+      }
+      .header p {
+        margin: 5px 0;
+        opacity: 0.9;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        margin-bottom: 30px;
+      }
+      .stat-card {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+      .stat-card h3 {
+        margin: 0 0 10px 0;
+        color: #667eea;
+        font-size: 14px;
+        text-transform: uppercase;
+      }
+      .stat-card .value {
+        font-size: 32px;
+        font-weight: bold;
+        color: #333;
+      }
+      .stat-card .label {
+        font-size: 12px;
+        color: #666;
+        margin-top: 5px;
+      }
+      .reports {
+        background: white;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        margin-bottom: 30px;
+      }
+      .reports h2 {
+        margin-top: 0;
+        color: #333;
+      }
+      .report-link {
+        display: block;
+        padding: 15px;
+        margin: 10px 0;
+        background: #f8f9fa;
+        border-left: 4px solid #667eea;
+        text-decoration: none;
+        color: #333;
+        border-radius: 4px;
+        transition: all 0.3s;
+      }
+      .report-link:hover {
+        background: #e9ecef;
+        transform: translateX(5px);
+      }
+      .report-link .title {
+        font-weight: bold;
+        font-size: 16px;
+        margin-bottom: 5px;
+      }
+      .report-link .desc {
+        font-size: 13px;
+        color: #666;
+      }
+      .queries {
+        background: #2d3748;
+        color: #e2e8f0;
+        padding: 30px;
+        border-radius: 8px;
+        margin-bottom: 30px;
+      }
+      .queries h2 {
+        margin-top: 0;
+        color: #f7fafc;
+      }
+      .query-box {
+        background: #1a202c;
+        padding: 15px;
+        border-radius: 4px;
+        margin: 10px 0;
+        font-family: "Monaco", "Courier New", monospace;
+        font-size: 13px;
+        overflow-x: auto;
+      }
+      .query-box pre {
+        margin: 0;
+        color: #81e6d9;
+      }
+      .footer {
+        text-align: center;
+        padding: 20px;
+        color: #666;
+        font-size: 14px;
+      }
+      .badge {
+        display: inline-block;
+        background: #48bb78;
+        color: white;
+        padding: 3px 8px;
+        border-radius: 12px;
+        font-size: 11px;
+        margin-left: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <h1>📊 Knowledge Graph Batch Processing Results</h1>
+      <p>
+        ✅ Successfully processed 5 markdown files and merged into unified
+        knowledge graph
+      </p>
+      <p>
+        🔬 Using LLM semantic matching (DeepSeek-V3) + PageRank importance
+        calculation
+      </p>
+    </div>
+
+    <div class="stats">
+      <div class="stat-card">
+        <h3>Files Processed</h3>
+        <div class="value">5</div>
+        <div class="label">Markdown lecture files</div>
+      </div>
+      <div class="stat-card">
+        <h3>Concepts Extracted</h3>
+        <div class="value">273</div>
+        <div class="label">Before merging</div>
+      </div>
+      <div class="stat-card">
+        <h3>Unique Concepts</h3>
+        <div class="value">180</div>
+        <div class="label">After LLM merging</div>
+      </div>
+      <div class="stat-card">
+        <h3>Multi-Document</h3>
+        <div class="value">40</div>
+        <div class="label">22.2% appear in multiple docs</div>
+      </div>
+      <div class="stat-card">
+        <h3>PageRank Boost</h3>
+        <div class="value">1.26x</div>
+        <div class="label">Multi-doc importance increase</div>
+      </div>
+      <div class="stat-card">
+        <h3>Max Importance</h3>
+        <div class="value">2733</div>
+        <div class="label">Top concept score</div>
+      </div>
+    </div>
+
+    <div class="reports">
+      <h2>📚 Generated Reports</h2>
+
+      <a href="BATCH_RESULTS.md" class="report-link">
+        <div class="title">
+          📋 BATCH_RESULTS.md <span class="badge">MAIN</span>
+        </div>
+        <div class="desc">
+          Complete summary of batch processing results with all key statistics
+        </div>
+      </a>
+
+      <a href="VISUAL_GUIDE.md" class="report-link">
+        <div class="title">
+          🎨 VISUAL_GUIDE.md <span class="badge">RECOMMENDED</span>
+        </div>
+        <div class="desc">
+          Visual explanations of the 4-graph merging process with diagrams
+        </div>
+      </a>
+
+      <a href="MERGE_REPORT.md" class="report-link">
+        <div class="title">🔬 MERGE_REPORT.md</div>
+        <div class="desc">
+          Detailed analysis of semantic merging and cross-document concepts
+        </div>
+      </a>
+
+      <a href="merged_graph_report.json" class="report-link">
+        <div class="title">📊 merged_graph_report.json</div>
+        <div class="desc">
+          Complete graph data export with all concepts and statistics
+        </div>
+      </a>
+
+      <a href="concept_merging_analysis.json" class="report-link">
+        <div class="title">📈 concept_merging_analysis.json</div>
+        <div class="desc">
+          Detailed merging statistics and multi-document concept breakdown
+        </div>
+      </a>
+
+      <a href="README_BATCH.md" class="report-link">
+        <div class="title">📖 README_BATCH.md</div>
+        <div class="desc">
+          System documentation with setup, usage, and API reference
+        </div>
+      </a>
+    </div>
+
+    <div class="queries">
+      <h2>🔍 Quick Neo4j Queries</h2>
+
+      <p><strong>1. View all concepts:</strong></p>
+      <div class="query-box">
+        <pre>
+MATCH (c:Concept {user_id: "batch_merged_corpus"}) 
+RETURN c 
+LIMIT 50</pre
+        >
+      </div>
+
+      <p><strong>2. Top 20 by importance:</strong></p>
+      <div class="query-box">
+        <pre>
+MATCH (c:Concept {user_id: "batch_merged_corpus"})
+RETURN c.name, c.importance, size(c.sources) as docs
+ORDER BY c.importance DESC 
+LIMIT 20</pre
+        >
+      </div>
+
+      <p><strong>3. Multi-document concepts only:</strong></p>
+      <div class="query-box">
+        <pre>
+MATCH (c:Concept {user_id: "batch_merged_corpus"})
+WHERE size(c.sources) > 1
+RETURN c</pre
+        >
+      </div>
+
+      <p><strong>4. Search for Normal Distribution variants:</strong></p>
+      <div class="query-box">
+        <pre>
+MATCH (c:Concept {user_id: "batch_merged_corpus"})
+WHERE c.name CONTAINS 'normal' OR c.name CONTAINS '正态'
+RETURN c.name, c.importance, c.sources</pre
+        >
+      </div>
+    </div>
+
+    <div class="reports">
+      <h2>🚀 Access Options</h2>
+
+      <a href="http://localhost:7474" target="_blank" class="report-link">
+        <div class="title">🗄️ Neo4j Browser</div>
+        <div class="desc">
+          Interactive graph database browser at localhost:7474
+        </div>
+      </a>
+
+      <a href="http://localhost:8000/docs" target="_blank" class="report-link">
+        <div class="title">🔌 FastAPI Documentation</div>
+        <div class="desc">
+          Interactive API docs at localhost:8000/docs (start with: python3
+          api.py)
+        </div>
+      </a>
+
+      <div class="report-link" style="cursor: default">
+        <div class="title">🐍 Python Scripts</div>
+        <div class="desc">
+          • batch_merge.py - Process all markdowns<br />
+          • analyze_merging.py - Analyze merging results<br />
+          • view_reports.py - Display summary
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>✨ Knowledge Graph System with LLM Semantic Matching</p>
+      <p>Built with Python, Neo4j, DeepSeek-V3, and FastAPI</p>
+      <p>User ID: <code>batch_merged_corpus</code></p>
+    </div>
+  </body>
+</html>

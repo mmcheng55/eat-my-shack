@@ -1,0 +1,264 @@
+{
+  "concepts": [
+    {
+      "name": "Introduction to Machine Learning",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading"
+    },
+    {
+      "name": "Types of Machine Learning",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading"
+    },
+    {
+      "name": "Machine Learning Fundamentals",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 1 heading"
+    },
+    {
+      "name": "Supervised Learning",
+      "definition": "Uses labeled training data to learn the mapping between inputs and outputs.",
+      "type": "term",
+      "context": "Types of Machine Learning"
+    },
+    {
+      "name": "Training Process",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading"
+    },
+    {
+      "name": "Example",
+      "definition": "In image classification, if the model predicts \"cat\" with 0.9 probability and the true label is \"cat\", the loss is low.",
+      "type": "term",
+      "context": "Training Process"
+    },
+    {
+      "name": "Machine Learning",
+      "definition": "a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed",
+      "type": "term",
+      "context": "Introduction to Machine Learning"
+    },
+    {
+      "name": "neural network",
+      "definition": "a computing system inspired by biological neural networks. It consists of interconnected nodes (neurons) organized in layers",
+      "type": "term",
+      "context": "Neural Networks"
+    },
+    {
+      "name": "ReLU",
+      "definition": "$f(x) = max(0, x)$",
+      "type": "term",
+      "context": "Neural Networks"
+    },
+    {
+      "name": "Key Concepts",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading"
+    },
+    {
+      "name": "Activation Function",
+      "definition": "A mathematical function that determines the output of a neural network node.",
+      "type": "term",
+      "context": "Neural Networks"
+    },
+    {
+      "name": "Neural Networks",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading"
+    },
+    {
+      "name": "Overfitting",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading"
+    },
+    {
+      "name": "Reinforcement Learning",
+      "definition": "Learns through trial and error using rewards and penalties.",
+      "type": "term",
+      "context": "Types of Machine Learning"
+    },
+    {
+      "name": "loss function",
+      "definition": "",
+      "type": "term",
+      "context": "Training Process"
+    },
+    {
+      "name": "Unsupervised Learning",
+      "definition": "Finds patterns in unlabeled data without predefined categories.",
+      "type": "term",
+      "context": "Types of Machine Learning"
+    },
+    {
+      "name": "Sigmoid",
+      "definition": "$\\sigma(x) = \\frac{1}{1+e^{-x}}$",
+      "type": "term",
+      "context": "Neural Networks"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "Introduction to Machine Learning",
+      "target": "Machine Learning Fundamentals",
+      "type": "IS_SUBTOPIC_OF",
+      "description": ""
+    },
+    {
+      "source": "Machine Learning",
+      "target": "Introduction to Machine Learning",
+      "type": "BELONGS_TO",
+      "description": ""
+    },
+    {
+      "source": "Types of Machine Learning",
+      "target": "Introduction to Machine Learning",
+      "type": "IS_SUBTOPIC_OF",
+      "description": ""
+    },
+    {
+      "source": "Supervised Learning",
+      "target": "Types of Machine Learning",
+      "type": "BELONGS_TO",
+      "description": ""
+    },
+    {
+      "source": "Unsupervised Learning",
+      "target": "Types of Machine Learning",
+      "type": "BELONGS_TO",
+      "description": ""
+    },
+    {
+      "source": "Reinforcement Learning",
+      "target": "Types of Machine Learning",
+      "type": "BELONGS_TO",
+      "description": ""
+    },
+    {
+      "source": "Key Concepts",
+      "target": "Machine Learning Fundamentals",
+      "type": "IS_SUBTOPIC_OF",
+      "description": ""
+    },
+    {
+      "source": "Neural Networks",
+      "target": "Key Concepts",
+      "type": "IS_SUBTOPIC_OF",
+      "description": ""
+    },
+    {
+      "source": "neural network",
+      "target": "Neural Networks",
+      "type": "BELONGS_TO",
+      "description": ""
+    },
+    {
+      "source": "Activation Function",
+      "target": "Neural Networks",
+      "type": "BELONGS_TO",
+      "description": ""
+    },
+    {
+      "source": "Sigmoid",
+      "target": "Neural Networks",
+      "type": "BELONGS_TO",
+      "description": ""
+    },
+    {
+      "source": "ReLU",
+      "target": "Neural Networks",
+      "type": "BELONGS_TO",
+      "description": ""
+    },
+    {
+      "source": "Training Process",
+      "target": "Key Concepts",
+      "type": "IS_SUBTOPIC_OF",
+      "description": ""
+    },
+    {
+      "source": "loss function",
+      "target": "Training Process",
+      "type": "BELONGS_TO",
+      "description": ""
+    },
+    {
+      "source": "Example",
+      "target": "Training Process",
+      "type": "BELONGS_TO",
+      "description": ""
+    },
+    {
+      "source": "Overfitting",
+      "target": "Machine Learning Fundamentals",
+      "type": "IS_SUBTOPIC_OF",
+      "description": ""
+    },
+    {
+      "source": "Supervised Learning",
+      "target": "Reinforcement Learning",
+      "type": "RELATED_TO",
+      "description": "Both under Types of Machine Learning"
+    },
+    {
+      "source": "Supervised Learning",
+      "target": "Unsupervised Learning",
+      "type": "RELATED_TO",
+      "description": "Both under Types of Machine Learning"
+    },
+    {
+      "source": "Reinforcement Learning",
+      "target": "Unsupervised Learning",
+      "type": "RELATED_TO",
+      "description": "Both under Types of Machine Learning"
+    },
+    {
+      "source": "Example",
+      "target": "loss function",
+      "type": "RELATED_TO",
+      "description": "Both under Training Process"
+    },
+    {
+      "source": "neural network",
+      "target": "ReLU",
+      "type": "RELATED_TO",
+      "description": "Both under Neural Networks"
+    },
+    {
+      "source": "neural network",
+      "target": "Activation Function",
+      "type": "RELATED_TO",
+      "description": "Both under Neural Networks"
+    },
+    {
+      "source": "neural network",
+      "target": "Sigmoid",
+      "type": "RELATED_TO",
+      "description": "Both under Neural Networks"
+    },
+    {
+      "source": "ReLU",
+      "target": "Activation Function",
+      "type": "RELATED_TO",
+      "description": "Both under Neural Networks"
+    },
+    {
+      "source": "ReLU",
+      "target": "Sigmoid",
+      "type": "RELATED_TO",
+      "description": "Both under Neural Networks"
+    },
+    {
+      "source": "Activation Function",
+      "target": "Sigmoid",
+      "type": "RELATED_TO",
+      "description": "Both under Neural Networks"
+    }
+  ]
+}

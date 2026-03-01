@@ -1,0 +1,194 @@
+{
+  "user_id": "7f8264d8-9685-4e2c-8aba-6fbcd3bca416",
+  "concepts": [
+    {
+      "name": "Neural Networks",
+      "definition": "inspired by the brain",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 5,
+      "sources": [
+        "https://example.com/test-semantic",
+        "user:289dde91-b9ba-46da-9fe1-9770cb1987c3",
+        "user:7d302d77-b4e4-406d-85af-0258ffcd46d2",
+        "user:26020b47-328b-4175-9eb9-e4ee1e2c4b58",
+        "user:7f8264d8-9685-4e2c-8aba-6fbcd3bca416"
+      ],
+      "hierarchy_level": 0,
+      "size": 4
+    },
+    {
+      "name": "Machine Learning",
+      "definition": "a field of AI that enables computers to learn from data without explicit programming",
+      "type": "term",
+      "context": "Machine Learning Basics",
+      "importance": 5,
+      "sources": [
+        "https://example.com/test-semantic",
+        "user:289dde91-b9ba-46da-9fe1-9770cb1987c3",
+        "user:7d302d77-b4e4-406d-85af-0258ffcd46d2",
+        "user:26020b47-328b-4175-9eb9-e4ee1e2c4b58",
+        "user:7f8264d8-9685-4e2c-8aba-6fbcd3bca416"
+      ],
+      "hierarchy_level": 0,
+      "size": 4
+    },
+    {
+      "name": "Deep Learning",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 5,
+      "sources": [
+        "https://example.com/test-semantic",
+        "user:289dde91-b9ba-46da-9fe1-9770cb1987c3",
+        "user:7d302d77-b4e4-406d-85af-0258ffcd46d2",
+        "user:26020b47-328b-4175-9eb9-e4ee1e2c4b58",
+        "user:7f8264d8-9685-4e2c-8aba-6fbcd3bca416"
+      ],
+      "hierarchy_level": 0,
+      "size": 4
+    },
+    {
+      "name": "Linear Regression",
+      "definition": "",
+      "type": "term",
+      "context": "Regression",
+      "importance": 4,
+      "sources": [
+        "user:289dde91-b9ba-46da-9fe1-9770cb1987c3",
+        "user:7d302d77-b4e4-406d-85af-0258ffcd46d2",
+        "user:26020b47-328b-4175-9eb9-e4ee1e2c4b58",
+        "user:7f8264d8-9685-4e2c-8aba-6fbcd3bca416"
+      ],
+      "hierarchy_level": 0,
+      "size": 4
+    },
+    {
+      "name": "Decision Trees",
+      "definition": "",
+      "type": "term",
+      "context": "Classification",
+      "importance": 4,
+      "sources": [
+        "user:289dde91-b9ba-46da-9fe1-9770cb1987c3",
+        "user:7d302d77-b4e4-406d-85af-0258ffcd46d2",
+        "user:26020b47-328b-4175-9eb9-e4ee1e2c4b58",
+        "user:7f8264d8-9685-4e2c-8aba-6fbcd3bca416"
+      ],
+      "hierarchy_level": 0,
+      "size": 4
+    },
+    {
+      "name": "Machine Learning Course",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 1 heading",
+      "importance": 4,
+      "sources": [
+        "user:289dde91-b9ba-46da-9fe1-9770cb1987c3",
+        "user:7d302d77-b4e4-406d-85af-0258ffcd46d2",
+        "user:26020b47-328b-4175-9eb9-e4ee1e2c4b58",
+        "user:7f8264d8-9685-4e2c-8aba-6fbcd3bca416"
+      ],
+      "hierarchy_level": 1,
+      "size": 6
+    },
+    {
+      "name": "Introduction to ML",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 4,
+      "sources": [
+        "user:289dde91-b9ba-46da-9fe1-9770cb1987c3",
+        "user:7d302d77-b4e4-406d-85af-0258ffcd46d2",
+        "user:26020b47-328b-4175-9eb9-e4ee1e2c4b58",
+        "user:7f8264d8-9685-4e2c-8aba-6fbcd3bca416"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "Supervised Learning",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 4,
+      "sources": [
+        "user:289dde91-b9ba-46da-9fe1-9770cb1987c3",
+        "user:7d302d77-b4e4-406d-85af-0258ffcd46d2",
+        "user:26020b47-328b-4175-9eb9-e4ee1e2c4b58",
+        "user:7f8264d8-9685-4e2c-8aba-6fbcd3bca416"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "What is Machine Learning?",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 4,
+      "sources": [
+        "user:289dde91-b9ba-46da-9fe1-9770cb1987c3",
+        "user:7d302d77-b4e4-406d-85af-0258ffcd46d2",
+        "user:26020b47-328b-4175-9eb9-e4ee1e2c4b58",
+        "user:7f8264d8-9685-4e2c-8aba-6fbcd3bca416"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "Regression",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 4,
+      "sources": [
+        "user:289dde91-b9ba-46da-9fe1-9770cb1987c3",
+        "user:7d302d77-b4e4-406d-85af-0258ffcd46d2",
+        "user:26020b47-328b-4175-9eb9-e4ee1e2c4b58",
+        "user:7f8264d8-9685-4e2c-8aba-6fbcd3bca416"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "Classification",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 4,
+      "sources": [
+        "user:289dde91-b9ba-46da-9fe1-9770cb1987c3",
+        "user:7d302d77-b4e4-406d-85af-0258ffcd46d2",
+        "user:26020b47-328b-4175-9eb9-e4ee1e2c4b58",
+        "user:7f8264d8-9685-4e2c-8aba-6fbcd3bca416"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "Key Components",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 4,
+      "sources": [
+        "user:289dde91-b9ba-46da-9fe1-9770cb1987c3",
+        "user:7d302d77-b4e4-406d-85af-0258ffcd46d2",
+        "user:26020b47-328b-4175-9eb9-e4ee1e2c4b58",
+        "user:7f8264d8-9685-4e2c-8aba-6fbcd3bca416"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    }
+  ],
+  "relationships": [],
+  "stats": {
+    "concept_count": 12,
+    "relationship_count": 16,
+    "avg_importance": 4.250000000000001
+  }
+}

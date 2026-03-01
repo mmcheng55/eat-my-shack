@@ -1,0 +1,394 @@
+[
+  {
+    "node": "Chapter 4: Polynomial Regression, Interaction Terms, and Categorical Variables",
+    "description": "Chapter 4: Polynomial Regression, Interaction Terms, and Categorical Variables",
+    "level": 1,
+    "page": 1,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=1"
+  },
+  {
+    "node": "Polynomial models",
+    "description": "Polynomial models",
+    "level": 2,
+    "page": 2,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=2"
+  },
+  {
+    "node": "General linear regression Y = Xβ + ε",
+    "description": "General linear regression Y = Xβ + ε",
+    "level": 3,
+    "page": 2,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=2"
+  },
+  {
+    "node": "Polynomial regression in one variable",
+    "description": "Polynomial regression in one variable",
+    "level": 3,
+    "page": 2,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=2"
+  },
+  {
+    "node": "Example: Y = β₀ + β₁X + β₂X² + ε",
+    "description": "Example: Y = β₀ + β₁X + β₂X² + ε",
+    "level": 4,
+    "page": 2,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=2"
+  },
+  {
+    "node": "Second‑order / quadratic model",
+    "description": "Second‑order / quadratic model",
+    "level": 4,
+    "page": 2,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=2"
+  },
+  {
+    "node": "Relationship between E(Y) and X",
+    "description": "Relationship between E(Y) and X",
+    "level": 3,
+    "page": 3,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=3"
+  },
+  {
+    "node": "Visual illustration",
+    "description": "Visual illustration",
+    "level": 4,
+    "page": 3,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=3"
+  },
+  {
+    "node": "Parameters: β₁ linear effect, β₂ quadratic effect",
+    "description": "Parameters: β₁ linear effect, β₂ quadratic effect",
+    "level": 4,
+    "page": 3,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=3"
+  },
+  {
+    "node": "General p‑th order polynomial",
+    "description": "General p‑th order polynomial",
+    "level": 3,
+    "page": 4,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=4"
+  },
+  {
+    "node": "Y = β₀ + β₁X + … + βₚXᵖ + ε",
+    "description": "Y = β₀ + β₁X + … + βₚXᵖ + ε",
+    "level": 4,
+    "page": 4,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=4"
+  },
+  {
+    "node": "Equivalent to multiple linear regression",
+    "description": "Equivalent to multiple linear regression",
+    "level": 4,
+    "page": 4,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=4"
+  },
+  {
+    "node": "Use cases",
+    "description": "Use cases",
+    "level": 3,
+    "page": 4,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=4"
+  },
+  {
+    "node": "Curvilinear effects",
+    "description": "Curvilinear effects",
+    "level": 4,
+    "page": 4,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=4"
+  },
+  {
+    "node": "Approximation of complex nonlinear functions",
+    "description": "Approximation of complex nonlinear functions",
+    "level": 4,
+    "page": 4,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=4"
+  },
+  {
+    "node": "Considerations in fitting polynomial models",
+    "description": "Considerations in fitting polynomial models",
+    "level": 2,
+    "page": 5,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=5"
+  },
+  {
+    "node": "Keep order low",
+    "description": "Keep order low",
+    "level": 3,
+    "page": 5,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=5"
+  },
+  {
+    "node": "Parsimony principle",
+    "description": "Parsimony principle",
+    "level": 3,
+    "page": 5,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=5"
+  },
+  {
+    "node": "Model selection strategies",
+    "description": "Model selection strategies",
+    "level": 3,
+    "page": 5,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=5"
+  },
+  {
+    "node": "Hazard of extrapolation",
+    "description": "Hazard of extrapolation",
+    "level": 3,
+    "page": 5,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=5"
+  },
+  {
+    "node": "Multicollinearity with narrow X range",
+    "description": "Multicollinearity with narrow X range",
+    "level": 3,
+    "page": 6,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=6"
+  },
+  {
+    "node": "Hierarchical models definition",
+    "description": "Hierarchical models definition",
+    "level": 3,
+    "page": 6,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=6"
+  },
+  {
+    "node": "Hierarchical vs non‑hierarchical",
+    "description": "Hierarchical vs non‑hierarchical",
+    "level": 4,
+    "page": 6,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=6"
+  },
+  {
+    "node": "Invariance under linear transformation",
+    "description": "Invariance under linear transformation",
+    "level": 4,
+    "page": 6,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=6"
+  },
+  {
+    "node": "Example: Wage data",
+    "description": "Example: Wage data",
+    "level": 2,
+    "page": 7,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=7"
+  },
+  {
+    "node": "Data: log hourly wage vs years of experience",
+    "description": "Data: log hourly wage vs years of experience",
+    "level": 3,
+    "page": 7,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=7"
+  },
+  {
+    "node": "Centering X",
+    "description": "Centering X",
+    "level": 3,
+    "page": 7,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=7"
+  },
+  {
+    "node": "Fitted model: Ŷ = 1.797 + 0.0134(X−X̄) − 0.00094(X−X̄)²",
+    "description": "Fitted model: Ŷ = 1.797 + 0.0134(X−X̄) − 0.00094(X−X̄)²",
+    "level": 3,
+    "page": 8,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=8"
+  },
+  {
+    "node": "ANOVA table",
+    "description": "ANOVA table",
+    "level": 3,
+    "page": 8,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=8"
+  },
+  {
+    "node": "Overall F‑test significance",
+    "description": "Overall F‑test significance",
+    "level": 3,
+    "page": 8,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=8"
+  },
+  {
+    "node": "Testing quadratic term",
+    "description": "Testing quadratic term",
+    "level": 3,
+    "page": 9,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=9"
+  },
+  {
+    "node": "Extra‑sum‑of‑squares method",
+    "description": "Extra‑sum‑of‑squares method",
+    "level": 4,
+    "page": 9,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=9"
+  },
+  {
+    "node": "F statistic 53.50",
+    "description": "F statistic 53.50",
+    "level": 4,
+    "page": 9,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=9"
+  },
+  {
+    "node": "Reject H₀: β₂ = 0",
+    "description": "Reject H₀: β₂ = 0",
+    "level": 4,
+    "page": 9,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=9"
+  },
+  {
+    "node": "Quantitative and qualitative variables",
+    "description": "Quantitative and qualitative variables",
+    "level": 2,
+    "page": 10,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=10"
+  },
+  {
+    "node": "Qualitative variables definition",
+    "description": "Qualitative variables definition",
+    "level": 3,
+    "page": 10,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=10"
+  },
+  {
+    "node": "Indicator (dummy) variables",
+    "description": "Indicator (dummy) variables",
+    "level": 3,
+    "page": 10,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=10"
+  },
+  {
+    "node": "Binary independent variables",
+    "description": "Binary independent variables",
+    "level": 2,
+    "page": 11,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=11"
+  },
+  {
+    "node": "Example: gestation length X₁ and smoking status X₂",
+    "description": "Example: gestation length X₁ and smoking status X₂",
+    "level": 3,
+    "page": 11,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=11"
+  },
+  {
+    "node": "Regression model Y = β₀ + β₁X₁ + β₂X₂ + ε",
+    "description": "Regression model Y = β₀ + β₁X₁ + β₂X₂ + ε",
+    "level": 3,
+    "page": 12,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=12"
+  },
+  {
+    "node": "Interpretation for X₂ = 0 and X₂ = 1",
+    "description": "Interpretation for X₂ = 0 and X₂ = 1",
+    "level": 3,
+    "page": 12,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=12"
+  },
+  {
+    "node": "Parallel regression lines",
+    "description": "Parallel regression lines",
+    "level": 3,
+    "page": 12,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=12"
+  },
+  {
+    "node": "Example: Birth weight data",
+    "description": "Example: Birth weight data",
+    "level": 2,
+    "page": 13,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=13"
+  },
+  {
+    "node": "Data description",
+    "description": "Data description",
+    "level": 3,
+    "page": 13,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=13"
+  },
+  {
+    "node": "Summary statistics",
+    "description": "Summary statistics",
+    "level": 3,
+    "page": 14,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=14"
+  },
+  {
+    "node": "Estimation of β₂",
+    "description": "Estimation of β₂",
+    "level": 3,
+    "page": 15,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=15"
+  },
+  {
+    "node": "Confidence interval for difference",
+    "description": "Confidence interval for difference",
+    "level": 3,
+    "page": 15,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=15"
+  },
+  {
+    "node": "Interaction term",
+    "description": "Interaction term",
+    "level": 2,
+    "page": 16,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=16"
+  },
+  {
+    "node": "General model Y = β₀ + β₁X₁ + β₂X₂ + β₃X₁X₂ + ε",
+    "description": "General model Y = β₀ + β₁X₁ + β₂X₂ + β₃X₁X₂ + ε",
+    "level": 3,
+    "page": 16,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=16"
+  },
+  {
+    "node": "Interpretation for X₂ = 0 and X₂ = 1",
+    "description": "Interpretation for X₂ = 0 and X₂ = 1",
+    "level": 3,
+    "page": 16,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=16"
+  },
+  {
+    "node": "Different slopes and intercepts",
+    "description": "Different slopes and intercepts",
+    "level": 3,
+    "page": 17,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=17"
+  },
+  {
+    "node": "Testing interaction",
+    "description": "Testing interaction",
+    "level": 2,
+    "page": 19,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=19"
+  },
+  {
+    "node": "SSR values",
+    "description": "SSR values",
+    "level": 3,
+    "page": 19,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=19"
+  },
+  {
+    "node": "F statistic 16.592",
+    "description": "F statistic 16.592",
+    "level": 3,
+    "page": 19,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=19"
+  },
+  {
+    "node": "Reject H₀: β₂ = β₃ = 0",
+    "description": "Reject H₀: β₂ = β₃ = 0",
+    "level": 3,
+    "page": 19,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=19"
+  },
+  {
+    "node": "Conclusion: lines differ",
+    "description": "Conclusion: lines differ",
+    "level": 3,
+    "page": 19,
+    "link": "http://172.17.129.253:5000/view-pdf/e0923377-ae41-439b-8dba-cff8913db10d?page=19"
+  }
+]

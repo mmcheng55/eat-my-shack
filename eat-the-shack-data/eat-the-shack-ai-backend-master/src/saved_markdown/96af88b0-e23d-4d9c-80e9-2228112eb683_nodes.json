@@ -1,0 +1,184 @@
+[
+  {
+    "node": "AMA3602 APPLIED LINEAR MODELS",
+    "description": "AMA3602 APPLIED LINEAR MODELS",
+    "level": 1,
+    "page": 1,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=1"
+  },
+  {
+    "node": "Chapter 2: Simple Linear Regression",
+    "description": "Chapter 2: Simple Linear Regression",
+    "level": 2,
+    "page": 1,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=1"
+  },
+  {
+    "node": "Model definition Yi = β₀ + β₁Xi + εᵢ",
+    "description": "Model definition Yi = β₀ + β₁Xi + εᵢ",
+    "level": 3,
+    "page": 2,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=2"
+  },
+  {
+    "node": "Assumptions",
+    "description": "- E(εᵢ)=0",
+    "level": 4,
+    "page": 2,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=2"
+  },
+  {
+    "node": "Observations",
+    "description": "- Yi = line + error",
+    "level": 4,
+    "page": 2,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=2"
+  },
+  {
+    "node": "Randomness of X",
+    "description": "- X treated as fixed, Y random",
+    "level": 3,
+    "page": 3,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=3"
+  },
+  {
+    "node": "Least‑Squares Estimation",
+    "description": "Least‑Squares Estimation",
+    "level": 3,
+    "page": 4,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=4"
+  },
+  {
+    "node": "Objective",
+    "description": "- Minimize Σ(Yᵢ−β₀−β₁Xᵢ)²",
+    "level": 4,
+    "page": 4,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=4"
+  },
+  {
+    "node": "Normal equations",
+    "description": "- nβ₀ + β₁ΣXᵢ = ΣYᵢ",
+    "level": 4,
+    "page": 5,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=5"
+  },
+  {
+    "node": "Solutions",
+    "description": "- β̂₁ = S_xy / S_xx",
+    "level": 4,
+    "page": 5,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=5"
+  },
+  {
+    "node": "Illustration of fit",
+    "description": "- Scatter plot with fitted line",
+    "level": 3,
+    "page": 6,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=6"
+  },
+  {
+    "node": "Alternative derivation",
+    "description": "- Re‑parameterization with ˜β₀",
+    "level": 3,
+    "page": 8,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=8"
+  },
+  {
+    "node": "Example: CEO salary vs ROE",
+    "description": "Example: CEO salary vs ROE",
+    "level": 3,
+    "page": 10,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=10"
+  },
+  {
+    "node": "Data summary",
+    "description": "- Σy, Σx, Σy², Σxy, Σx²",
+    "level": 4,
+    "page": 11,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=11"
+  },
+  {
+    "node": "Calculations",
+    "description": "- β̂₁ = 15.8851",
+    "level": 4,
+    "page": 12,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=12"
+  },
+  {
+    "node": "Properties of estimators",
+    "description": "Properties of estimators",
+    "level": 3,
+    "page": 13,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=13"
+  },
+  {
+    "node": "Unbiasedness",
+    "description": "- E(β̂₁)=β₁",
+    "level": 4,
+    "page": 14,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=14"
+  },
+  {
+    "node": "Variance",
+    "description": "- Var(β̂₁)=σ² / S_xx",
+    "level": 4,
+    "page": 15,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=15"
+  },
+  {
+    "node": "Gauss‑Markov Theorem",
+    "description": "- Least‑squares estimators are BLUE",
+    "level": 3,
+    "page": 17,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=17"
+  },
+  {
+    "node": "Estimation of error variance",
+    "description": "Estimation of error variance",
+    "level": 3,
+    "page": 18,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=18"
+  },
+  {
+    "node": "Residuals",
+    "description": "- eᵢ = Yᵢ − Ŷᵢ",
+    "level": 4,
+    "page": 18,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=18"
+  },
+  {
+    "node": "SSRes",
+    "description": "- Σeᵢ²",
+    "level": 4,
+    "page": 18,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=18"
+  },
+  {
+    "node": "σ̂² (第18-19页)",
+    "description": "- σ̂² = SSRes / (n−2)",
+    "level": 4,
+    "page": 1,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=1"
+  },
+  {
+    "node": "Review of interval estimation",
+    "description": "Review of interval estimation",
+    "level": 3,
+    "page": 20,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=20"
+  },
+  {
+    "node": "Confidence interval definition",
+    "description": "- (θ̂₁, θ̂₂) with P(θ̂₁<θ<θ̂₂)=1−α",
+    "level": 4,
+    "page": 20,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=20"
+  },
+  {
+    "node": "Normal population example",
+    "description": "- Confidence interval for μ with known σ²",
+    "level": 4,
+    "page": 21,
+    "link": "http://172.17.129.253:5000/view-pdf/96af88b0-e23d-4d9c-80e9-2228112eb683?page=21"
+  }
+]

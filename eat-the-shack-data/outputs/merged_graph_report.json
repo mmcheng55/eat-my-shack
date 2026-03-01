@@ -1,0 +1,336 @@
+{
+  "user_id": "batch_merged_corpus",
+  "total_concepts": 180,
+  "total_relationships": 0,
+  "multi_document_concepts": 40,
+  "top_20_concepts": [
+    {
+      "Concept": "[Multiple Linear Regression (Chapter 3)]",
+      "Type": "topic",
+      "Hierarchy": "h1",
+      "Size": 6,
+      "Importance": "2733.0",
+      "Docs": 1,
+      "Sources": "910fa98a-73e"
+    },
+    {
+      "Concept": "[AMA3602 APPLIED LINEAR MODELS](http://1",
+      "Type": "topic",
+      "Hierarchy": "h1",
+      "Size": 6,
+      "Importance": "2028.0",
+      "Docs": 4,
+      "Sources": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[AMA3602 Applied Linear Models](http://1",
+      "Type": "topic",
+      "Hierarchy": "h1",
+      "Size": 6,
+      "Importance": "1483.0",
+      "Docs": 1,
+      "Sources": "660dc1dd-ab9"
+    },
+    {
+      "Concept": "[Chapter 1. Preliminaries](http://172.17",
+      "Type": "topic",
+      "Hierarchy": "h2",
+      "Size": 5,
+      "Importance": "1418.0",
+      "Docs": 1,
+      "Sources": "660dc1dd-ab9"
+    },
+    {
+      "Concept": "[AMA3602 APPLIED LINEAR MODELS](http://1",
+      "Type": "topic",
+      "Hierarchy": "h1",
+      "Size": 6,
+      "Importance": "1203.0",
+      "Docs": 1,
+      "Sources": "05379370-df1"
+    },
+    {
+      "Concept": "[Chapter 1. Preliminaries](http://172.17",
+      "Type": "topic",
+      "Hierarchy": "h2",
+      "Size": 5,
+      "Importance": "1138.0",
+      "Docs": 1,
+      "Sources": "05379370-df1"
+    },
+    {
+      "Concept": "[有用分布](http://127.0.0.1:5000/view-pdf/20",
+      "Type": "topic",
+      "Hierarchy": "h2",
+      "Size": 5,
+      "Importance": "992.0",
+      "Docs": 4,
+      "Sources": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[Chapter 2. Simple Linear Regression](ht",
+      "Type": "topic",
+      "Hierarchy": "h1",
+      "Size": 6,
+      "Importance": "723.0",
+      "Docs": 1,
+      "Sources": "91e4fdba-b06"
+    },
+    {
+      "Concept": "[课程信息](http://127.0.0.1:5000/view-pdf/20",
+      "Type": "topic",
+      "Hierarchy": "h2",
+      "Size": 5,
+      "Importance": "332.0",
+      "Docs": 4,
+      "Sources": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[回归建模介绍](http://127.0.0.1:5000/view-pdf/",
+      "Type": "topic",
+      "Hierarchy": "h2",
+      "Size": 5,
+      "Importance": "312.0",
+      "Docs": 4,
+      "Sources": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[假设检验基础](http://127.0.0.1:5000/view-pdf/",
+      "Type": "topic",
+      "Hierarchy": "h2",
+      "Size": 5,
+      "Importance": "312.0",
+      "Docs": 4,
+      "Sources": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[Data and Computation](http://172.17.129",
+      "Type": "topic",
+      "Hierarchy": "h2",
+      "Size": 5,
+      "Importance": "278.0",
+      "Docs": 1,
+      "Sources": "910fa98a-73e"
+    },
+    {
+      "Concept": "[Chi-square Distribution](http://172.17.",
+      "Type": "topic",
+      "Hierarchy": "h3",
+      "Size": 4,
+      "Importance": "253.0",
+      "Docs": 1,
+      "Sources": "660dc1dd-ab9"
+    },
+    {
+      "Concept": "[Estimation of σ²](http://172.17.129.253",
+      "Type": "topic",
+      "Hierarchy": "h2",
+      "Size": 5,
+      "Importance": "233.0",
+      "Docs": 1,
+      "Sources": "910fa98a-73e"
+    },
+    {
+      "Concept": "[Multiple Linear Regression Model](http:",
+      "Type": "topic",
+      "Hierarchy": "h2",
+      "Size": 5,
+      "Importance": "233.0",
+      "Docs": 1,
+      "Sources": "910fa98a-73e"
+    },
+    {
+      "Concept": "[正态分布](http://127.0.0.1:5000/view-pdf/20",
+      "Type": "topic",
+      "Hierarchy": "h3",
+      "Size": 4,
+      "Importance": "228.0",
+      "Docs": 4,
+      "Sources": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[卡方分布](http://127.0.0.1:5000/view-pdf/20",
+      "Type": "topic",
+      "Hierarchy": "h3",
+      "Size": 4,
+      "Importance": "228.0",
+      "Docs": 4,
+      "Sources": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[t分布](http://127.0.0.1:5000/view-pdf/207",
+      "Type": "topic",
+      "Hierarchy": "h3",
+      "Size": 4,
+      "Importance": "228.0",
+      "Docs": 4,
+      "Sources": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[t-Distribution](http://172.17.129.253:5",
+      "Type": "topic",
+      "Hierarchy": "h3",
+      "Size": 4,
+      "Importance": "218.0",
+      "Docs": 1,
+      "Sources": "660dc1dd-ab9"
+    },
+    {
+      "Concept": "[Introduction to Regression Modeling](ht",
+      "Type": "topic",
+      "Hierarchy": "h3",
+      "Size": 4,
+      "Importance": "218.0",
+      "Docs": 1,
+      "Sources": "660dc1dd-ab9"
+    }
+  ],
+  "cross_document_concepts": [
+    {
+      "Concept": "[AMA3602 APPLIED LINEAR MODELS](http://127.0.",
+      "Type": "topic",
+      "Documents": 4,
+      "Importance": "2028.0",
+      "Hierarchy": "h1",
+      "Source Files": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[有用分布](http://127.0.0.1:5000/view-pdf/2070d95",
+      "Type": "topic",
+      "Documents": 4,
+      "Importance": "992.0",
+      "Hierarchy": "h2",
+      "Source Files": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[课程信息](http://127.0.0.1:5000/view-pdf/2070d95",
+      "Type": "topic",
+      "Documents": 4,
+      "Importance": "332.0",
+      "Hierarchy": "h2",
+      "Source Files": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[回归建模介绍](http://127.0.0.1:5000/view-pdf/2070d",
+      "Type": "topic",
+      "Documents": 4,
+      "Importance": "312.0",
+      "Hierarchy": "h2",
+      "Source Files": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[假设检验基础](http://127.0.0.1:5000/view-pdf/2070d",
+      "Type": "topic",
+      "Documents": 4,
+      "Importance": "312.0",
+      "Hierarchy": "h2",
+      "Source Files": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[正态分布](http://127.0.0.1:5000/view-pdf/2070d95",
+      "Type": "topic",
+      "Documents": 4,
+      "Importance": "228.0",
+      "Hierarchy": "h3",
+      "Source Files": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[卡方分布](http://127.0.0.1:5000/view-pdf/2070d95",
+      "Type": "topic",
+      "Documents": 4,
+      "Importance": "228.0",
+      "Hierarchy": "h3",
+      "Source Files": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[t分布](http://127.0.0.1:5000/view-pdf/2070d95f",
+      "Type": "topic",
+      "Documents": 4,
+      "Importance": "228.0",
+      "Hierarchy": "h3",
+      "Source Files": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[p值](http://127.0.0.1:5000/view-pdf/2070d95f-",
+      "Type": "topic",
+      "Documents": 4,
+      "Importance": "140.0",
+      "Hierarchy": "h3",
+      "Source Files": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[简单线性回归模型](http://127.0.0.1:5000/view-pdf/207",
+      "Type": "topic",
+      "Documents": 4,
+      "Importance": "140.0",
+      "Hierarchy": "h3",
+      "Source Files": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[F分布](http://127.0.0.1:5000/view-pdf/2070d95f",
+      "Type": "topic",
+      "Documents": 4,
+      "Importance": "140.0",
+      "Hierarchy": "h3",
+      "Source Files": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[标准正态分布](http://127.0.0.1:5000/view-pdf/2070d",
+      "Type": "topic",
+      "Documents": 4,
+      "Importance": "96.0",
+      "Hierarchy": "h3",
+      "Source Files": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[示例：正态均值检验](http://127.0.0.1:5000/view-pdf/20",
+      "Type": "topic",
+      "Documents": 4,
+      "Importance": "52.0",
+      "Hierarchy": "h3",
+      "Source Files": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[授课时间与地点](http://127.0.0.1:5000/view-pdf/2070",
+      "Type": "topic",
+      "Documents": 4,
+      "Importance": "52.0",
+      "Hierarchy": "h3",
+      "Source Files": "2070d95f, lecture1..."
+    },
+    {
+      "Concept": "[辅导课时间与地点](http://127.0.0.1:5000/view-pdf/207",
+      "Type": "topic",
+      "Documents": 4,
+      "Importance": "52.0",
+      "Hierarchy": "h3",
+      "Source Files": "2070d95f, lecture1..."
+    }
+  ],
+  "hierarchy_distribution": [
+    {
+      "Level": "h1",
+      "Count": 5,
+      "Size": 6
+    },
+    {
+      "Level": "h2",
+      "Count": 33,
+      "Size": 5
+    },
+    {
+      "Level": "h3",
+      "Count": 71,
+      "Size": 4
+    },
+    {
+      "Level": "h4",
+      "Count": 71,
+      "Size": 3
+    }
+  ],
+  "statistics": {
+    "avg_importance": 135.09444444444443,
+    "max_importance": 2733
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "summary": {
+    "total_concepts": 180,
+    "single_doc_concepts": 140,
+    "multi_doc_concepts": 40,
+    "merge_rate": "22.2%",
+    "avg_importance_multi_doc": 161.05,
+    "avg_importance_single_doc": 127.67857142857143,
+    "importance_boost_ratio": 1.2613706293706295
+  },
+  "multi_doc_concepts": [
+    {
+      "Concept Name": "[AMA3602 APPLIED LINEAR MODELS](http://127.0.0.1:5",
+      "Type": "topic",
+      "Level": "h1",
+      "Size": 6,
+      "Docs": 4,
+      "Importance": "2028",
+      "Avg Per Doc": "507",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[有用分布](http://127.0.0.1:5000/view-pdf/2070d95f-d60",
+      "Type": "topic",
+      "Level": "h2",
+      "Size": 5,
+      "Docs": 4,
+      "Importance": "992",
+      "Avg Per Doc": "248",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[课程信息](http://127.0.0.1:5000/view-pdf/2070d95f-d60",
+      "Type": "topic",
+      "Level": "h2",
+      "Size": 5,
+      "Docs": 4,
+      "Importance": "332",
+      "Avg Per Doc": "83",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[回归建模介绍](http://127.0.0.1:5000/view-pdf/2070d95f-d",
+      "Type": "topic",
+      "Level": "h2",
+      "Size": 5,
+      "Docs": 4,
+      "Importance": "312",
+      "Avg Per Doc": "78",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[假设检验基础](http://127.0.0.1:5000/view-pdf/2070d95f-d",
+      "Type": "topic",
+      "Level": "h2",
+      "Size": 5,
+      "Docs": 4,
+      "Importance": "312",
+      "Avg Per Doc": "78",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[正态分布](http://127.0.0.1:5000/view-pdf/2070d95f-d60",
+      "Type": "topic",
+      "Level": "h3",
+      "Size": 4,
+      "Docs": 4,
+      "Importance": "228",
+      "Avg Per Doc": "57",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[卡方分布](http://127.0.0.1:5000/view-pdf/2070d95f-d60",
+      "Type": "topic",
+      "Level": "h3",
+      "Size": 4,
+      "Docs": 4,
+      "Importance": "228",
+      "Avg Per Doc": "57",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[t分布](http://127.0.0.1:5000/view-pdf/2070d95f-d603",
+      "Type": "topic",
+      "Level": "h3",
+      "Size": 4,
+      "Docs": 4,
+      "Importance": "228",
+      "Avg Per Doc": "57",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[p值](http://127.0.0.1:5000/view-pdf/2070d95f-d603-",
+      "Type": "topic",
+      "Level": "h3",
+      "Size": 4,
+      "Docs": 4,
+      "Importance": "140",
+      "Avg Per Doc": "35",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[简单线性回归模型](http://127.0.0.1:5000/view-pdf/2070d95f",
+      "Type": "topic",
+      "Level": "h3",
+      "Size": 4,
+      "Docs": 4,
+      "Importance": "140",
+      "Avg Per Doc": "35",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[F分布](http://127.0.0.1:5000/view-pdf/2070d95f-d603",
+      "Type": "topic",
+      "Level": "h3",
+      "Size": 4,
+      "Docs": 4,
+      "Importance": "140",
+      "Avg Per Doc": "35",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[标准正态分布](http://127.0.0.1:5000/view-pdf/2070d95f-d",
+      "Type": "topic",
+      "Level": "h3",
+      "Size": 4,
+      "Docs": 4,
+      "Importance": "96",
+      "Avg Per Doc": "24",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[示例：正态均值检验](http://127.0.0.1:5000/view-pdf/2070d95",
+      "Type": "topic",
+      "Level": "h3",
+      "Size": 4,
+      "Docs": 4,
+      "Importance": "52",
+      "Avg Per Doc": "13",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[授课时间与地点](http://127.0.0.1:5000/view-pdf/2070d95f-",
+      "Type": "topic",
+      "Level": "h3",
+      "Size": 4,
+      "Docs": 4,
+      "Importance": "52",
+      "Avg Per Doc": "13",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[辅导课时间与地点](http://127.0.0.1:5000/view-pdf/2070d95f",
+      "Type": "topic",
+      "Level": "h3",
+      "Size": 4,
+      "Docs": 4,
+      "Importance": "52",
+      "Avg Per Doc": "13",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[散点图与线性关系](http://127.0.0.1:5000/view-pdf/2070d95f",
+      "Type": "topic",
+      "Level": "h3",
+      "Size": 4,
+      "Docs": 4,
+      "Importance": "52",
+      "Avg Per Doc": "13",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[目的与示例](http://127.0.0.1:5000/view-pdf/2070d95f-d6",
+      "Type": "topic",
+      "Level": "h3",
+      "Size": 4,
+      "Docs": 4,
+      "Importance": "52",
+      "Avg Per Doc": "13",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[章节](http://127.0.0.1:5000/view-pdf/2070d95f-d603-",
+      "Type": "topic",
+      "Level": "h3",
+      "Size": 4,
+      "Docs": 4,
+      "Importance": "52",
+      "Avg Per Doc": "13",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[讲师与联系方式](http://127.0.0.1:5000/view-pdf/2070d95f-",
+      "Type": "topic",
+      "Level": "h3",
+      "Size": 4,
+      "Docs": 4,
+      "Importance": "52",
+      "Avg Per Doc": "13",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[基本要素](http://127.0.0.1:5000/view-pdf/2070d95f-d60",
+      "Type": "topic",
+      "Level": "h3",
+      "Size": 4,
+      "Docs": 4,
+      "Importance": "52",
+      "Avg Per Doc": "13",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[部门](http://127.0.0.1:5000/view-pdf/2070d95f-d603-",
+      "Type": "topic",
+      "Level": "h3",
+      "Size": 4,
+      "Docs": 4,
+      "Importance": "52",
+      "Avg Per Doc": "13",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[定义与解释](http://127.0.0.1:5000/view-pdf/2070d95f-d6",
+      "Type": "topic",
+      "Level": "h4",
+      "Size": 3,
+      "Docs": 4,
+      "Importance": "42",
+      "Avg Per Doc": "10",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[条件均值与方差](http://127.0.0.1:5000/view-pdf/2070d95f-",
+      "Type": "topic",
+      "Level": "h4",
+      "Size": 3,
+      "Docs": 4,
+      "Importance": "42",
+      "Avg Per Doc": "10",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[与t分布的关系](http://127.0.0.1:5000/view-pdf/2070d95f-",
+      "Type": "topic",
+      "Level": "h4",
+      "Size": 3,
+      "Docs": 4,
+      "Importance": "42",
+      "Avg Per Doc": "10",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    },
+    {
+      "Concept Name": "[与样本均值的关系](http://127.0.0.1:5000/view-pdf/2070d95f",
+      "Type": "topic",
+      "Level": "h4",
+      "Size": 3,
+      "Docs": 4,
+      "Importance": "42",
+      "Avg Per Doc": "10",
+      "Sources": "2070d95f, lecture1, user:a28, 2070d95f"
+    }
+  ]
+}

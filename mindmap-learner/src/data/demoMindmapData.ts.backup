@@ -1,0 +1,522 @@
+import type { Neo4jMindmapData } from "@/components/MindmapViewer";
+
+// Demo Neo4j JSON format data for Machine Learning Fundamentals
+
+export const DEMO_NEO4J_MINDMAP: Neo4jMindmapData = {
+  // "user_id": "1",
+  // "course_id": "e1b18ad2-0753-474c-b0d8-af8b3ec3085d",
+  "graph_key": "1:course:e1b18ad2-0753-474c-b0d8-af8b3ec3085d",
+  "has_graph": true,
+  "concepts": [
+    {
+      "name": "[MATH2012 Fundamental Concepts of Mathematics Assignment 2](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=1)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 1 heading",
+      "importance": 2028,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 1,
+      "size": 6
+    },
+    {
+      "name": "[Chapter 3 (Section 3.1 – 3.3)](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=4)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 413,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "[Chapter 3 (Section 3.1 – 3.3)](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 413,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "[Chapter 2 (Section 2.5)](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=2)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 233,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "[Chapter 2 (Section 2.5)](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=3)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 188,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "[Chapter 2 (Section 2.1 – 2.4)](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=2)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 188,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "[Chapter 3 (Section 3.1 – 3.3)](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=6)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 143,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "[Chapter 3 (Section 3.1 – 3.3)](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=3)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 98,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "[Contact](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=2)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 53,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "[Starred Questions](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=2)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 53,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "[Instructions](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=1)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 53,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "[References on Mathematical Writing](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=2)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 53,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "[Guidelines on Writing](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=1)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 53,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "[Q12 Rational operations](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=4)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q24 Mod 3 square property](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q7 Negations](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=3)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q22 Equality of sets A and B](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q18 Set difference & symmetric difference](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=4)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q8 Negations of vector statements](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=3)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q10 Tautology proof](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=3)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q20 Existence of X](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q3 Logical consequences](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=2)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q15 Square congruence](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=4)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q28 Fermat little theorem mod 7](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=6)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q29 Congruence sum](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=6)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q16 Mod 6 → Mod 3](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=4)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q17 Set identities](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=4)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q23 Prime mod 6](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q11 Prove integer properties](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=3)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q19 Set inclusion statements](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=4)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q14 Exponentiation congruence](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=4)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q2 Show implications](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=2)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q4 Translate to quantified statements](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=2)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q26 Congruence squares](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q1 Construct truth tables](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=2)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q25 Condition for 5n ≡ 1 (mod 8)](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q9 Negations of function continuity](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=3)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q21 Power set properties](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q6 Open set definition](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=2)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q27 Difference of squares](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=5)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q13 Transitivity of congruence](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=4)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[Q5 Upper bound definitions](uploads/64c64ab2-b538-418d-992e-9a9c6cbec043.pdf?page=2)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 43,
+      "sources": [
+        "string"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    }
+  ],
+  "relationships": [],
+  "stats": {
+    "concept_count": 42,
+    "relationship_count": 41,
+    "avg_importance": 124.19047619047618
+  }
+}

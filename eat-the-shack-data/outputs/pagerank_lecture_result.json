@@ -1,0 +1,571 @@
+{
+  "user_id": "a2839f29-c567-4704-be36-d3292fbaf816",
+  "concepts": [
+    {
+      "name": "[AMA3602 APPLIED LINEAR MODELS](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=1)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 1 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 1,
+      "size": 6
+    },
+    {
+      "name": "[回归建模介绍](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=18)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "[有用分布](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=2)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "[课程信息](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=1)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "[假设检验基础](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=15)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 2 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 2,
+      "size": 5
+    },
+    {
+      "name": "[标准正态分布](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=5)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[章节](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=1)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[散点图与线性关系](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=19)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[F分布](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=14)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[t分布](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=10)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[基本要素](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=15)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[正态分布](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=2)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[卡方分布](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=6)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[辅导课时间与地点](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=1)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[p值](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=17)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[部门](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=1)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[简单线性回归模型](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=20)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[授课时间与地点](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=1)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[目的与示例](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=18)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[示例：正态均值检验](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=16)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[讲师与联系方式](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=1)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 3 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 3,
+      "size": 4
+    },
+    {
+      "name": "[与样本方差的关系](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=9)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[基本性质](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=3)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[定义](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=14)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[条件均值与方差](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=21)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[推导说明](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=13)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[性质](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=8)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[密度与分布函数](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=5)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[定义与解释](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=17)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[定义与记号](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=2)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[模型设定](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=20)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[与t分布的关系](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=14)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[定义](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=6)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[定义](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=10)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[密度函数图示](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=7)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[标准正态分布](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=3)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[与样本均值的关系](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=12)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[密度函数特征](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=4)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[密度与收敛性](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=11)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    },
+    {
+      "name": "[计算方法](http://127.0.0.1:5000/view-pdf/2070d95f-d603-421d-bf5d-692de0cbcf58?page=17)",
+      "definition": "",
+      "type": "topic",
+      "context": "Level 4 heading",
+      "importance": 7,
+      "sources": [
+        "https://example.com/lecture/2070d95f",
+        "https://example.com/lecture1",
+        "user:a2839f29-c567-4704-be36-d3292fbaf816"
+      ],
+      "hierarchy_level": 4,
+      "size": 3
+    }
+  ],
+  "relationships": [],
+  "stats": {
+    "concept_count": 40,
+    "relationship_count": 39,
+    "avg_importance": 7.0
+  }
+}
